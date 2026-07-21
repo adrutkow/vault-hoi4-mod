@@ -1,0 +1,6 @@
+spriteTypes = {
+    spriteType = {
+        name = GFX_SPE_adam_the_first
+        texturefile = gfx/leaders/SPE/portrait_SPE_adam_the_first.dds
+    }
+}

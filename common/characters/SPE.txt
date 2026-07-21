@@ -1,0 +1,14 @@
+characters = {
+	SPE_adam_the_first = {
+		name = SPE_adam_the_first
+		portraits = {
+			civilian = {
+				large= GFX_SPE_adam_the_first
+			}
+		}
+		country_leader = {
+			ideology = falangism
+		}
+	}	
+}
+
