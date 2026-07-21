@@ -15,6 +15,47 @@
 	continuous_focus_position = { x = 100 y = 3000 }
 
 
+focus = {
+		id = increase_ouzo_production
+		icon = GFX_focus_AFG_afghan_bank
+		
+		x = 9
+		y = 0
+		#relative_position_id = AST_empower_the_workers
+		
+		available = {
+			NOT = { is_in_faction_with = DUB }
+		
+		}
+			bypass = {
+
+		}
+		
+		cost = 3
+		#prerequisite = { focus = AST_workers_paradise }
+		
+	
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+		
+		   add_timed_idea = { idea = ouzo days = 320 }
+		
+		}
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				SLM = { has_government = communism }
+				factor = 1
+			}
+		}
+		
+	}
+
 	focus = {
 		id = time_to_rebuild
 		icon = GFX_goal_generic_construct_infrastructure
@@ -3584,6 +3625,49 @@
 	
 	#MILITARY#
 	
+focus = {
+		id = invent_furry_porn
+		icon = GFX_focus_AST_squander_bug
+		
+		
+		
+		x = -1
+		y = 0
+		#relative_position_id = attack_the_gremlin_of_moscow
+		
+		available = {
+			NOT = { is_in_faction_with = DUB }
+		
+		}
+			bypass = {
+
+		}
+		
+		cost = 100
+		#prerequisite = { focus = attack_the_gremlin_of_moscow }
+		
+	
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+		   add_ideas = { furry_porn }
+		}
+
+		
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				GLE = { has_government = communism }
+				factor = 1
+			}
+		}
+		
+	}
+
 	focus = {
 		id = Greek_guard
 		icon = GFX_focus_GRE_reviving_the_spartan_warrior_spirit

@@ -2,6 +2,62 @@ ideas = {
 
 	country = { 
 
+ouzo = {
+				picture = ETH_coffee_exports
+			allowed = {
+				tag = sla
+			}
+			avalible = {
+			
+			}
+			cancel ={
+			
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+		
+				
+			removal_cost = -1
+				
+			modifier = {
+
+				  consumer_goods_factor = -1
+				  
+			}
+		}
+
+
+furry_porn = {
+				picture = gre_venerate_the_ancient_hellenes_plato
+			allowed = {
+				tag = sla
+			}
+			avalible = {
+			
+			}
+			cancel ={
+			
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+		
+				
+			removal_cost = -1
+				
+			modifier = {
+
+				  weekly_manpower = 100000
+				  
+			}
+		}
+
+
 	vault_reperations_sla = {
 				picture = generic_goods_red_bonus
 			allowed = {
