@@ -22,4 +22,19 @@ leader_traits = {
 		political_power_factor = 0.2
 		democratic_drift = 0.1
 	}
+	trait_spe_eintevan = {
+		random = no
+
+		political_power_factor = 0.2
+		planning_speed = 0.25
+		research_speed_factor = 0.25
+	}
+	trait_spe_dietz = {
+		random = no
+
+		production_speed_buildings_factor = 0.2
+		cic_construction_boost_factor = 0.1
+		line_change_production_efficiency_factor = 0.1
+		production_factory_efficiency_gain_factor = 0.1
+	}
 }

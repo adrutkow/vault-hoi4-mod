@@ -32,10 +32,16 @@
  trait_spe_musta_desc:0 "The people will follow musta"
  trait_spe_leon:0 "Will for democracy"
  trait_spe_leon_desc:0 "Leon listens to the people"
+ trait_spe_eintevan:0 "Education Minister"
+ trait_spe_eintevan:0 "Genius"
+
+
 
  speedland.1.t:0 "This is an event for speedland"
  speedland.1.d:0 "This is event descritipjoi"
  speedland.1.a:0 "Option A"
  speedland.1.b:0 "Option B"
 
+ SPE_start_bakuganbot_repairs: "Start BakuganBot repairs"
+ SPE_start_bakuganbot_repairs_desc: "We must recover BakuganBot power to what it was"
 

@@ -9,6 +9,7 @@ recruit_character = SPE_adam_the_first
 recruit_character = SPE_krzyk_brzeszczykiewicz
 recruit_character = SPE_leon_whitefungus
 recruit_character = SPE_musta_hardgas
+recruit_character = SPE_eintevan_torio
 
 set_convoys = 20
 

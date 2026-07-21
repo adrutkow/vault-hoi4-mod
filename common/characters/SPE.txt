@@ -137,5 +137,65 @@ characters = {
 		}
 	}
 
+	SPE_eintevan_torio = {
+		name = SPE_eintevan_torio
+		portraits = {
+			civilian = {
+				large = GFX_SPE_eintevan_torio
+				small = GFX_idea_SPE_eintevan_torio
+			}
+		}
+		country_leader = {
+			ideology = democratic
+		}
+		advisor = {
+			cost = 200
+			slot = political_advisor
+			idea_token = SPE_eintevan_torio
+			allowed = {
+				original_tag = SPE
+			}
+			available = {
+
+			}
+			traits = {
+				trait_spe_eintevan
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+	SPE_dietz_nutoriosus = {
+		name = SPE_dietz_nutoriosus
+		portraits = {
+			civilian = {
+				large = GFX_SPE_dietz_nutoriosus
+				small = GFX_idea_SPE_dietz_nutoriosus
+			}
+		}
+		country_leader = {
+			ideology = democratic
+		}
+		advisor = {
+			cost = 150
+			slot = political_advisor
+			idea_token = SPE_dietz_nutoriosus
+			allowed = {
+				original_tag = SPE
+			}
+			available = {
+
+			}
+			traits = {
+				trait_spe_dietz
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
 }
 

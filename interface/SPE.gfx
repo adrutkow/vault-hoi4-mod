@@ -23,8 +23,8 @@ spriteTypes = {
 
 	# Leon Whitefungus
 	spriteType = {
-		name = GFX_idea_SPE_leon_whitefungus
-		texturefile = gfx/interface/SPE/idea_SPE_leon_whitefungus.dds
+		name = GFX_SPE_leon_whitefungus
+		texturefile = gfx/leaders/SPE/portrait_SPE_leon_whitefungus.dds
 	}
 	spriteType = {
 		name = GFX_idea_SPE_leon_whitefungus
@@ -33,11 +33,38 @@ spriteTypes = {
 
 	# Musta Hardgas
 	spriteType = {
-		name = GFX_idea_SPE_musta_hardgas
-		texturefile = gfx/interface/SPE/idea_SPE_musta_hardgas.dds
+		name = GFX_SPE_musta_hardgas
+		texturefile = gfx/leaders/SPE/portrait_SPE_musta_hardgas.dds
 	}
 	spriteType = {
 		name = GFX_idea_SPE_musta_hardgas
 		texturefile = gfx/interface/SPE/idea_SPE_musta_hardgas.dds
 	}
+
+	# Dietz Nutoriosus
+	spriteType = {
+		name = GFX_SPE_dietz_nutoriosus
+		texturefile = gfx/leaders/SPE/portrait_SPE_dietz_nutoriosus.dds
+	}
+	spriteType = {
+		name = GFX_idea_SPE_dietz_nutoriosus
+		texturefile = gfx/interface/SPE/idea_SPE_dietz_nutoriosus.dds
+	}
+
+	# Eintevan Torio
+	spriteType = {
+		name = GFX_SPE_eintevan_torio
+		texturefile = gfx/leaders/SPE/portrait_SPE_eintevan_torio.dds
+	}
+	spriteType = {
+		name = GFX_idea_SPE_eintevan_torio
+		texturefile = gfx/interface/SPE/idea_SPE_eintevan_torio.dds
+	}
+
+	# Focuses (goals)
+	spriteType = {
+		name = GFX_focus_SPE_bakuganbot
+		texturefile = "gfx/interface/SPE/focus_SPE_bakuganbot.dds"
+	}
+
 }
