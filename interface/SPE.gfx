@@ -1,6 +1,24 @@
 spriteTypes = {
+	# With transparency, save file with DXT5
+
+	# Adam the first
     spriteType = {
         name = GFX_SPE_adam_the_first
         texturefile = gfx/leaders/SPE/portrait_SPE_adam_the_first.dds
     }
+
+    spriteType = {
+        name = GFX_idea_SPE_adam_the_first
+        texturefile = gfx/interface/SPE/idea_SPE_adam_the_first.dds
+    }
+
+	# Krzyk Brzeszczykiewicz
+	spriteType = {
+		name = GFX_SPE_krzyk_brzeszczykiewicz
+		texturefile = gfx/leaders/SPE/portrait_SPE_krzyk_brzeszczykiewicz.dds
+	}
+	spriteType = {
+		name = GFX_idea_SPE_krzyk_brzeszczykiewicz
+		texturefile = gfx/interface/SPE/idea_SPE_krzyk_brzeszczykiewicz.dds
+	}
 }

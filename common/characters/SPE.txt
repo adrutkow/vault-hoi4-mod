@@ -3,12 +3,79 @@ characters = {
 		name = SPE_adam_the_first
 		portraits = {
 			civilian = {
-				large= GFX_SPE_adam_the_first
+				large = GFX_SPE_adam_the_first
+				small = GFX_idea_SPE_adam_the_first
 			}
 		}
 		country_leader = {
-			ideology = falangism
+			ideology = oligarchism
 		}
-	}	
+
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = SPE_adam_the_first
+			ledger = army
+			allowed = {
+				original_tag = SPE
+			}
+			available = {
+
+			}
+			traits = {
+				
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+
+	}
+
+	SPE_krzyk_brzeszczykiewicz = {
+		name = SPE_krzyk_brzeszczykiewicz
+		portraits = {
+			army = {
+				large = GFX_SPE_krzyk_brzeszczykiewicz
+				small = GFX_idea_SPE_krzyk_brzeszczykiewicz
+			}
+			civilian = {
+				large = GFX_SPE_krzyk_brzeszczykiewicz
+			}
+		}
+
+		field_marshal = {
+			traits = { thorough_planner }
+			skill=4
+			attack_skill=4
+			defense_skill=2
+			planning_skill=4
+			logistics_skill=3
+		}
+
+		country_leader = {
+			ideology = fascism
+		}
+
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = SPE_krzyk_brzeszczykiewicz
+			ledger = army
+			allowed = {
+				original_tag = SPE
+			}
+			available = {
+
+			}
+			traits = {
+				sanation_militarist
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
 }
 

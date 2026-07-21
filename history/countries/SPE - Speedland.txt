@@ -1,9 +1,12 @@
 ﻿capital = 85
+oob = "POL_1936"
 # Starting tech
 set_technology = {
 	infantry_weapons = 0
 }
+
 recruit_character = SPE_adam_the_first
+recruit_character = SPE_krzyk_brzeszczykiewicz
 
 set_convoys = 20
 
@@ -52,24 +55,19 @@ set_convoys = 20
 	}
 }
 
-
-#SPE = { puppet = AJE }
-
 set_politics = {
-	ruling_party = fascism
+	ruling_party = neutrality
 	last_election = "1936.1.1"
 	election_frequency = 48
 	elections_allowed = no
 }
 
 set_popularities = {
-	democratic = 1
-	fascism = 80
-	communism = 10
-	neutrality = 9
+	democratic = 9
+	fascism = 10
+	communism = 1
+	neutrality = 80
 }
-
-
 
 1939.1.1 = {
 	set_politics = {
