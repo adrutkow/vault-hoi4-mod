@@ -6,7 +6,6 @@ spriteTypes = {
         name = GFX_SPE_adam_the_first
         texturefile = gfx/leaders/SPE/portrait_SPE_adam_the_first.dds
     }
-
     spriteType = {
         name = GFX_idea_SPE_adam_the_first
         texturefile = gfx/interface/SPE/idea_SPE_adam_the_first.dds
@@ -20,5 +19,25 @@ spriteTypes = {
 	spriteType = {
 		name = GFX_idea_SPE_krzyk_brzeszczykiewicz
 		texturefile = gfx/interface/SPE/idea_SPE_krzyk_brzeszczykiewicz.dds
+	}
+
+	# Leon Whitefungus
+	spriteType = {
+		name = GFX_idea_SPE_leon_whitefungus
+		texturefile = gfx/interface/SPE/idea_SPE_leon_whitefungus.dds
+	}
+	spriteType = {
+		name = GFX_idea_SPE_leon_whitefungus
+		texturefile = gfx/interface/SPE/idea_SPE_leon_whitefungus.dds
+	}
+
+	# Musta Hardgas
+	spriteType = {
+		name = GFX_idea_SPE_musta_hardgas
+		texturefile = gfx/interface/SPE/idea_SPE_musta_hardgas.dds
+	}
+	spriteType = {
+		name = GFX_idea_SPE_musta_hardgas
+		texturefile = gfx/interface/SPE/idea_SPE_musta_hardgas.dds
 	}
 }

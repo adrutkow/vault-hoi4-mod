@@ -2,6 +2,8 @@
 
  SPE_adam_the_first:0 "Adam the First"
  SPE_krzyk_brzeszczykiewicz:0 "Krzyk Brzeszczykiewicz"
+ SPE_leon_whitefungus:0 "Leon Whitefungus"
+ SPE_musta_hardgas:0 "Musta Hardgas"
 
  SPE_fascism:0 "Speedland"
  SPE_fascism_DEF:0 "Speedland"
@@ -23,4 +25,17 @@
  SPE_ADJ:0 "Speedlandian"
  SPE_subject:0 "$OVERLORDADJ$ $SPE$"
  SPE_subject_DEF:0 "$OVERLORDADJ$ $SPE$"
- 
+
+ trait_spe_krzyk:0 "Love for Speedland"
+ trait_spe_krzyk_desc:0 "Scream if you love Speedland"
+ trait_spe_musta:0 "Musta work"
+ trait_spe_musta_desc:0 "The people will follow musta"
+ trait_spe_leon:0 "Will for democracy"
+ trait_spe_leon_desc:0 "Leon listens to the people"
+
+ speedland.1.t:0 "This is an event for speedland"
+ speedland.1.d:0 "This is event descritipjoi"
+ speedland.1.a:0 "Option A"
+ speedland.1.b:0 "Option B"
+
+

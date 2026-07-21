@@ -10,7 +10,6 @@ characters = {
 		country_leader = {
 			ideology = oligarchism
 		}
-
 		advisor = {
 			cost = 100
 			slot = theorist
@@ -29,7 +28,6 @@ characters = {
 				factor = 1.000
 			}
 		}
-
 	}
 
 	SPE_krzyk_brzeszczykiewicz = {
@@ -45,7 +43,7 @@ characters = {
 		}
 
 		field_marshal = {
-			traits = { thorough_planner }
+			traits = { thorough_planner trait_spe_krzyk}
 			skill=4
 			attack_skill=4
 			defense_skill=2
@@ -69,7 +67,69 @@ characters = {
 
 			}
 			traits = {
-				sanation_militarist
+				trait_spe_krzyk
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+	SPE_leon_whitefungus = {
+		name = SPE_leon_whitefungus
+		portraits = {
+			civilian = {
+				large = GFX_SPE_leon_whitefungus
+				small = GFX_idea_SPE_leon_whitefungus
+			}
+		}
+		country_leader = {
+			ideology = democratic
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = SPE_leon_whitefungus
+			ledger = army
+			allowed = {
+				original_tag = SPE
+			}
+			available = {
+
+			}
+			traits = {
+				trait_spe_leon
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+	SPE_musta_hardgas = {
+		name = SPE_musta_hardgas
+		portraits = {
+			civilian = {
+				large = GFX_SPE_musta_hardgas
+				small = GFX_idea_SPE_musta_hardgas
+			}
+		}
+		country_leader = {
+			ideology = communism
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = SPE_musta_hardgas
+			ledger = army
+			allowed = {
+				original_tag = SPE
+			}
+			available = {
+
+			}
+			traits = {
+				trait_spe_musta
 			}
 			ai_will_do = {
 				factor = 1.000

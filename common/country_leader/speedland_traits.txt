@@ -1,0 +1,25 @@
+leader_traits = {
+    trait_spe_krzyk = {
+        random = no
+		sprite = 13
+
+		fascism_drift = 0.1
+        army_attack_factor = 0.1
+		defence = 0.1
+		war_support_weekly = 0.01
+    }
+	trait_spe_musta = {
+		random = no
+		sprite = 13
+
+		political_power_factor = 0.1
+		production_speed_buildings_factor = 0.1
+		communism_drift = 0.01
+	}
+	trait_spe_leon = {
+		random = no
+		
+		political_power_factor = 0.2
+		democratic_drift = 0.1
+	}
+}
