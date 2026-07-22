@@ -15,13 +15,14 @@ focus_tree = {
 	}
 	default = no
 
-
 	############################
-	#### INDUSTRIAL SECTION ####
+	#### BAKUGANBOT SECTION ####
 	############################
 
+	#minion cloning army
+	#bob the minion
 	focus = {
-		id = SPE_start_bakuganbot_repairs
+		id = SPE_investigate_bakuganbot
 		icon = GFX_focus_SPE_bakuganbot
 		x = -5
 		y = 0
@@ -49,6 +50,162 @@ focus_tree = {
 			}
 		}
 	}
+
+	focus = {
+		id = POL_bakuganbot_salvage_parts
+		icon = GFX_goal_generic_war_with_comintern
+		
+		mutually_exclusive = { focus = SPE_start_bakuganbot_repairs }
+
+		x = 61
+		y = 0
+		cost = 10
+		
+		allow_branch = {
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = obsolete_focus_branches_visibility
+						option = HIDE
+					}
+				}
+				NOT = {
+					OR = {
+						has_completed_focus = POL_complete_april_constitution
+						has_completed_focus = POL_nationalist_constitution
+						has_completed_focus = POL_assemble_the_regency_council
+						has_completed_focus = POL_restore_the_sejm
+					}
+				}
+			}
+		}
+		
+		offset = {
+			x = -13
+			y = 0
+			trigger = {
+				has_completed_focus = POL_organize_the_peasants_strike
+				has_game_rule = {
+					rule = obsolete_focus_branches_visibility
+					option = HIDE
+				}
+			}
+		}
+
+		available_if_capitulated = yes
+		
+		available = {
+			OR = {
+				has_idea = POL_looming_peasants_strike
+				has_idea = POL_great_peasants_strike
+			}
+			NOT = {
+				has_completed_focus = POL_agrarian_reform
+			}
+		}
+		
+		bypass = {
+			OR = {
+				has_government = democratic
+				has_government = communism
+			}
+		}
+
+		ai_will_do = {
+			factor = 2.5
+		}
+
+		available_if_capitulated = yes
+
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			hidden_effect = { #collapse focus tree
+				load_focus_tree = {
+					tree = polish_focus
+					keep_completed = yes
+				}
+				mark_focus_tree_layout_dirty = yes
+			}
+			POL_sanation_left_opposition_remove = yes
+			POL_sanation_right_opposition_remove = yes
+			hidden_effect = { 88 = { set_state_flag = POL_added_to_strike_flag } } #Krakow is always part of the strike
+			custom_effect_tooltip = peasant_strike_organizing_tt
+			unlock_decision_category_tooltip = POL_organize_the_peasants_strike
+		}
+	}
+
+	focus = {
+		id = SPE_start_bakuganbot_repairs
+		icon = GFX_focus_SPE_bakuganbot
+		x = -1
+		y = 1
+		cost = 5
+		relative_position_id = SPE_investigate_bakuganbot
+		prerequisite = { focus = SPE_investigate_bakuganbot }
+		mutually_exclusive = { focus = SPE_salvage_bakuganbot_parts }
+
+		ai_will_do = {
+			factor = 10
+		}
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			#activate_mission = POL_four_year_plan_mission
+			set_variable = {
+				var = POL_investments_var
+				value = 1
+			}
+			add_tech_bonus = {
+				name = SPE_the_four_year_plan
+				bonus = 1.0
+				uses = 1
+				category = construction_tech
+			}
+			add_timed_idea = {
+				idea = POL_four_year_plan_idea
+				days = 1460
+			}
+		}
+	}
+
+	focus = {
+		id = SPE_salvage_bakuganbot_parts
+		icon = GFX_focus_SPE_bakuganbot
+		x = 1
+		y = 1
+		cost = 5
+		relative_position_id = SPE_investigate_bakuganbot
+		prerequisite = { focus = SPE_investigate_bakuganbot }
+		mutually_exclusive = { focus = SPE_start_bakuganbot_repairs }
+		
+		ai_will_do = {
+			factor = 10
+		}
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			#activate_mission = POL_four_year_plan_mission
+			set_variable = {
+				var = POL_investments_var
+				value = 1
+			}
+			add_tech_bonus = {
+				name = SPE_the_four_year_plan
+				bonus = 1.0
+				uses = 1
+				category = construction_tech
+			}
+			add_timed_idea = {
+				idea = POL_four_year_plan_idea
+				days = 1460
+			}
+		}
+	}
+
+
+	############################
+	#### INDUSTRIAL SECTION ####
+	############################
+
+
 
 	focus = {
 		id = POL_the_four_year_plan
