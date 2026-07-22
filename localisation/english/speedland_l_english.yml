@@ -4,6 +4,9 @@
  SPE_krzyk_brzeszczykiewicz:0 "Krzyk Brzeszczykiewicz"
  SPE_leon_whitefungus:0 "Leon Whitefungus"
  SPE_musta_hardgas:0 "Musta Hardgas"
+ SPE_eintevan_torio:0 "Eintevan Torio"
+ SPE_remag_torio:0 "Remag Torio"
+ SPE_dietz_nutoriosus:0 "Dietz Nutoriosus"
 
  SPE_fascism:0 "Speedland"
  SPE_fascism_DEF:0 "Speedland"
@@ -34,14 +37,16 @@
  trait_spe_leon_desc:0 "Leon listens to the people"
  trait_spe_eintevan:0 "Education Minister"
  trait_spe_eintevan:0 "Genius"
-
-
+ trait_spe_remag:0 "Nepo child"
+ trait_spe_remag_desc:0 "Not as good as his father"
+ trait_spe_dietz:0 "Leader of Engineering"
+ trait_spe_dietz_desc:0 "A master at his craft"
 
  speedland.1.t:0 "This is an event for speedland"
  speedland.1.d:0 "This is event descritipjoi"
  speedland.1.a:0 "Option A"
  speedland.1.b:0 "Option B"
 
- SPE_start_bakuganbot_repairs: "Start BakuganBot repairs"
- SPE_start_bakuganbot_repairs_desc: "We must recover BakuganBot power to what it was"
+ SPE_start_bakuganbot_repairs:0 "Start BakuganBot repairs"
+ SPE_start_bakuganbot_repairs_desc:0 "We must recover BakuganBot power to what it was"
 

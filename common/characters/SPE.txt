@@ -167,6 +167,36 @@ characters = {
 		}
 	}
 
+	SPE_remag_torio = {
+		name = SPE_remag_torio
+		portraits = {
+			civilian = {
+				large = GFX_SPE_remag_torio
+				small = GFX_idea_SPE_remag_torio
+			}
+		}
+		country_leader = {
+			ideology = democratic
+		}
+		advisor = {
+			cost = 200
+			slot = political_advisor
+			idea_token = SPE_remag_torio
+			allowed = {
+				original_tag = SPE
+			}
+			available = {
+
+			}
+			traits = {
+				trait_spe_remag
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
 	SPE_dietz_nutoriosus = {
 		name = SPE_dietz_nutoriosus
 		portraits = {

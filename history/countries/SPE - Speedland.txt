@@ -10,6 +10,8 @@ recruit_character = SPE_krzyk_brzeszczykiewicz
 recruit_character = SPE_leon_whitefungus
 recruit_character = SPE_musta_hardgas
 recruit_character = SPE_eintevan_torio
+recruit_character = SPE_dietz_nutoriosus
+recruit_character = SPE_remag_torio
 
 set_convoys = 20
 

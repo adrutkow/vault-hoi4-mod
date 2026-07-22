@@ -1,10 +1,13 @@
 spriteTypes = {	
+
+
+	# Repair bakuganBot
 	SpriteType = {
-		name = "GFX_focus_POL_the_four_year_plan_shine"
-		texturefile = "gfx/interface/goals/focus_POL_the_four_year_plan.dds"
+		name = "GFX_focus_SPE_bakuganbot_shine"
+		texturefile = gfx/interface/SPE/focus_SPE_bakuganbot.dds
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
-			animationmaskfile = "gfx/interface/goals/focus_POL_the_four_year_plan.dds"
+			animationmaskfile = gfx/interface/SPE/focus_SPE_bakuganbot.dds
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
 			animationrotation = -90.0		# -90 clockwise 90 counterclockwise(by default)
 			animationlooping = no			# yes or no ;)
@@ -17,7 +20,7 @@ spriteTypes = {
 		}
 
 		animation = {
-			animationmaskfile = "gfx/interface/goals/focus_POL_the_four_year_plan.dds"
+			animationmaskfile = gfx/interface/SPE/focus_SPE_bakuganbot.dds
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
 			animationrotation = 90.0		# -90 clockwise 90 counterclockwise(by default)
 			animationlooping = no			# yes or no ;)

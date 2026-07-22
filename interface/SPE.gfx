@@ -1,6 +1,10 @@
 spriteTypes = {
 	# With transparency, save file with DXT5
 
+	#########################
+	#		CHARACTERS		#
+	#########################
+
 	# Adam the first
     spriteType = {
         name = GFX_SPE_adam_the_first
@@ -61,7 +65,21 @@ spriteTypes = {
 		texturefile = gfx/interface/SPE/idea_SPE_eintevan_torio.dds
 	}
 
-	# Focuses (goals)
+	# Remag Torio
+	spriteType = {
+		name = GFX_SPE_remag_torio
+		texturefile = gfx/leaders/SPE/portrait_SPE_remag_torio.dds
+	}
+	spriteType = {
+		name = GFX_idea_SPE_remag_torio
+		texturefile = gfx/interface/SPE/idea_SPE_remag_torio.dds
+	}
+
+	#########################
+	#		 FOCUSES  		#
+	#########################
+
+	# Repair bakuganBot
 	spriteType = {
 		name = GFX_focus_SPE_bakuganbot
 		texturefile = "gfx/interface/SPE/focus_SPE_bakuganbot.dds"
