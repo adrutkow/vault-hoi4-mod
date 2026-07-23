@@ -1,6 +1,55 @@
 ideas = {
 
 country = {
+	SPE_bakuganbot_repairs_1 = {
+		picture = idea_research
+		allowed = {
+			original_tag = SPE
+		}
+		modifier = {
+			research_speed_factor = 0.1
+		}
+	}
+
+	SPE_bakuganbot_repairs_2 = {
+		picture = idea_research
+		allowed = {
+			original_tag = SPE
+		}
+		modifier = {
+			research_speed_factor = 0.25
+		}
+	}
+
+	SPE_bakuganbot_repairs_3 = {
+		picture = idea_research
+		allowed = {
+			original_tag = SPE
+		}
+		modifier = {
+			research_speed_factor = 0.3
+		}
+	}
+
+	SPE_bakuganbot_weapons_module = {
+		picture = idea_research
+		allowed = {
+			original_tag = SPE
+		}
+		modifier = {
+			industrial_capacity_factory = 0.1
+		}
+	}
+
+	SPE_bakuganbot_automation_module = {
+		picture = idea_research
+		allowed = {
+			original_tag = SPE
+		}
+		modifier = {
+			construction_speed = 0.10
+		}
+	}
 
 	POL_new_military_academy_idea = {
 
