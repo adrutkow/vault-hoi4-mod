@@ -21,32 +21,158 @@ focus_tree = {
 
 	#minion cloning army
 	#bob the minion
+	#Build polish mosques
 	focus = {
 		id = SPE_investigate_bakuganbot
 		icon = GFX_focus_SPE_bakuganbot
-		x = -5
+		x = -15
 		y = 0
 		cost = 5
 
 		ai_will_do = {
 			factor = 10
 		}
-		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_RESEARCH }
 		completion_reward = {
-			#activate_mission = POL_four_year_plan_mission
 			set_variable = {
-				var = POL_investments_var
+				var = SPE_bakuganbot_investigated
 				value = 1
 			}
-			add_tech_bonus = {
-				name = SPE_the_four_year_plan
-				bonus = 1.0
-				uses = 1
-				category = construction_tech
+		}
+	}
+
+	focus = {
+		id = SPE_reject_technology
+		icon = GFX_focus_SPE_bakuganbot
+		relative_position_id = SPE_investigate_bakuganbot
+
+		mutually_exclusive = { focus = SPE_investigate_bakuganbot }
+
+		x = 4
+		y = 0
+		cost = 5
+
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			set_variable = {
+				var = SPE_god_path
+				value = 1
 			}
-			add_timed_idea = {
-				idea = POL_four_year_plan_idea
-				days = 1460
+		}
+	}
+
+	focus = {
+		id = SPE_establish_holy_orders
+		icon = GFX_focus_SPE_bakuganbot
+		x = 0
+		y = 1
+		cost = 10
+		relative_position_id = SPE_reject_technology
+
+		prerequisite = {
+			focus = SPE_reject_technology
+		}
+
+		completion_reward = {
+			# Create the template used by the decision.
+			division_template = {
+				name = "Holy Militia"
+				priority = 1
+				is_locked = yes
+
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 1 y = 2 }
+				}
+			}
+			custom_effect_tooltip = SPE_unlock_holy_recruitment_tt
+		}
+	}
+
+
+	focus = {
+		id = SPE_make_religion_mandatory
+		icon = GFX_focus_SPE_bakuganbot
+		relative_position_id = SPE_reject_technology
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = SPE_reject_technology
+		prerequisite = {
+			focus = SPE_reject_technology
+		}
+	}
+
+	focus = {
+		id = SPE_study_polish_mosques
+		icon = GFX_focus_SPE_bakuganbot
+		relative_position_id = SPE_follow_allah
+		x = 0
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = SPE_reject_technology
+		}
+		completion_reward = {
+			set_technology = {
+				SPE_temple_construction = 1
+			}
+			custom_effect_tooltip = SPE_unlock_temples_tt
+		}
+	}
+
+
+	focus = {
+		id = SPE_seek_jesus
+		icon = GFX_focus_SPE_bakuganbot
+		mutually_exclusive = { focus = SPE_follow_allah }
+		relative_position_id = SPE_reject_technology
+		x = 4
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = SPE_reject_technology
+		}
+	}
+
+	focus = {
+		id = SPE_follow_allah
+		icon = GFX_focus_SPE_bakuganbot
+		relative_position_id = SPE_reject_technology
+		x = 5
+		y = 1
+		cost = 10
+		prerequisite = {
+			focus = SPE_reject_technology
+		}
+		completion_reward = {
+			set_technology = {
+				SPE_polish_mosque_construction = 1
+			}
+			custom_effect_tooltip = SPE_unlock_temples_tt
+		}
+	}
+
+	focus = {
+		id = SPE_mass_produce_praying_mats
+		icon = GFX_focus_SPE_bakuganbot
+		x = 2
+		y = 1
+		cost = 10
+		relative_position_id = SPE_follow_allah
+		prerequisite = {
+			focus = SPE_follow_allah
+		}
+		completion_reward = {
+			add_to_variable = {
+				var = SPE_faith
+				value = 50
 			}
 		}
 	}
@@ -55,8 +181,6 @@ focus_tree = {
 		id = POL_bakuganbot_salvage_parts
 		icon = GFX_goal_generic_war_with_comintern
 		
-		mutually_exclusive = { focus = SPE_start_bakuganbot_repairs }
-
 		x = 61
 		y = 0
 		cost = 10
@@ -149,21 +273,7 @@ focus_tree = {
 		}
 		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_RESEARCH }
 		completion_reward = {
-			#activate_mission = POL_four_year_plan_mission
-			set_variable = {
-				var = POL_investments_var
-				value = 1
-			}
-			add_tech_bonus = {
-				name = SPE_the_four_year_plan
-				bonus = 1.0
-				uses = 1
-				category = construction_tech
-			}
-			add_timed_idea = {
-				idea = POL_four_year_plan_idea
-				days = 1460
-			}
+			
 		}
 	}
 

@@ -49,4 +49,12 @@
 
  SPE_start_bakuganbot_repairs:0 "Start BakuganBot repairs"
  SPE_start_bakuganbot_repairs_desc:0 "We must recover BakuganBot power to what it was"
+ SPE_reject_technology:0 "Seek God"
+ SPE_reject_technology_desc:0 "Technology is against God's teachings, we need to reject it."
+
+ SPE_faith:0 "Faith"
+
+ SPE_polish_mosque:0 "Polish Mosque"
+ SPE_polish_mosque_plural:0 "Polish Mosques"
+ SPE_polish_mosque_desc:0 "A mosque inspired from Poland"
 

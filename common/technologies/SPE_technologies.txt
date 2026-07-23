@@ -1,0 +1,9 @@
+technologies = {
+    SPE_polish_mosque_construction = {
+        research_cost = 1
+        enable_building = {
+            building = SPE_polish_mosque
+            level = 1
+        }
+    }
+}

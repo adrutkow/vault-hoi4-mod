@@ -1,0 +1,21 @@
+ideologies = {
+
+    neutrality = {
+
+        theocracy = {
+            types = {
+                theocracy
+            }
+
+            color = { 240 220 120 }
+
+            can_be_randomly_selected = no
+
+            rules = {
+                can_create_factions = yes
+                can_join_factions = yes
+                can_declare_war_without_wargoal_when_in_war = no
+            }
+        }
+    }
+}
