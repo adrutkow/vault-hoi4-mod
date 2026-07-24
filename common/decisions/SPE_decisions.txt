@@ -1,50 +1,30 @@
-SPE_decisions = {
-
-    icon = generic_recruitment
-
-    allowed = {
-        original_tag = SPE
-    }
-    visible = {
-        #has_completed_focus = SPE_establish_holy_orders
-    }
+SPE_faith_decisions_category = {
     SPE_recruit_holy_militia = {
-        icon = generic_recruitment
-        allowed = {
+        icon = infiltrate_state
+        available = {
             original_tag = SPE
         }
-        visible = {
-            #has_completed_focus = SPE_establish_holy_orders
-        }
         available = {
-            check_variable = {
-                SPE_faith >= 50
-            }
+            check_variable = { SPE_faith > 49 }
         }
         days_re_enable = 90
         complete_effect = {
             subtract_from_variable = {
-                SPE_faith = 50
+                var = SPE_faith
+                value = 50
             }
-            capital_scope = {
-                create_unit = {
-                    division = "name = \"1st Holy Militia\" division_template = \"Holy Militia\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
-                    owner = ROOT
-                }
-                create_unit = {
-                    division = "name = \"2nd Holy Militia\" division_template = \"Holy Militia\" start_experience_factor = 0.2 start_equipment_factor = 1.0"
-                    owner = ROOT
-                }
-            }
-        }
-        ai_will_do = {
-            base = 1
-            modifier = {
-                factor = 0
-                check_variable = {
-                    SPE_faith < 100
-                }
-            }
+			random_owned_controlled_state = {
+				hidden_effect = {
+					create_unit = { 
+						division = "name = \"Infantry Division\" division_template = \"Infantry Division\" start_experience_factor = 0.3 start_equipment_factor = 0.75"
+						owner = ROOT
+					}
+					create_unit = { 
+						division = "name = \"Infantry Division\" division_template = \"Infantry Division\" start_experience_factor = 0.3 start_equipment_factor = 0.75"
+						owner = ROOT
+					}
+				}
+			}
         }
     }
 }

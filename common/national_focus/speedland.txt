@@ -107,6 +107,7 @@ focus_tree = {
 		prerequisite = {
 			focus = SPE_reject_unholy_technology
 		}
+
 	}
 
 	focus = {
@@ -158,6 +159,7 @@ focus_tree = {
 			focus = SPE_reject_unholy_technology
 		}
 		completion_reward = {
+			unlock_decision_category_tooltip = SPE_faith_decisions
 			add_to_variable = {
 				var = SPE_faith
 				value = 25

@@ -5,6 +5,11 @@ set_technology = {
 	infantry_weapons = 0
 }
 
+set_variable = {
+    var = SPE_faith
+    value = 67
+}
+
 recruit_character = SPE_adam_the_first
 recruit_character = SPE_krzyk_brzeszczykiewicz
 recruit_character = SPE_leon_whitefungus

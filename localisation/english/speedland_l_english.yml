@@ -70,3 +70,8 @@
  SPE_bakuganbot_repairs_2:0 "BakuganBot repaired"
  SPE_bakuganbot_repairs_2_desc:0 "BakuganBot at its full power"
 
+ # DECISIONS
+ SPE_faith_decisions_category:0 "Religious decisions"
+
+ # CUSTOM GUI
+ SPE_FAITH_VALUE:0 "[?SPE_faith|0]"
