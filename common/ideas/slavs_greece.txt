@@ -7,7 +7,7 @@ ouzo = {
 			allowed = {
 				tag = sla
 			}
-			avalible = {
+			available = {
 			
 			}
 			cancel ={
@@ -35,7 +35,7 @@ furry_porn = {
 			allowed = {
 				tag = sla
 			}
-			avalible = {
+			available = {
 			
 			}
 			cancel ={
@@ -63,7 +63,7 @@ furry_porn = {
 			allowed = {
 				tag = sla
 			}
-			avalible = {
+			available = {
 			
 			}
 			cancel ={
@@ -90,7 +90,7 @@ furry_porn = {
 			allowed = {
 				tag= SLA
 			}
-			avalible = {
+			available = {
 			
 			}
 			cancel ={
@@ -118,7 +118,7 @@ furry_porn = {
 			allowed = {
 				tag= SLA
 			}
-			avalible = {
+			available = {
 			
 			}
 			cancel ={
@@ -147,7 +147,7 @@ furry_porn = {
 			allowed = {
 				tag= SLA
 			}
-			avalible = {
+			available = {
 			
 			}
 			cancel ={
@@ -176,7 +176,7 @@ furry_porn = {
 			allowed = {
 				tag= SLA
 			}
-			avalible = {
+			available = {
 			
 			}
 			cancel ={
@@ -205,7 +205,7 @@ furry_porn = {
 			allowed = {
 				tag= SLA
 			}
-			avalible = {
+			available = {
 			
 			}
 			cancel ={
@@ -234,7 +234,7 @@ furry_porn = {
 			allowed = {
 				tag= SLA
 			}
-			avalible = {
+			available = {
 			
 			}
 			cancel ={
@@ -260,7 +260,7 @@ furry_porn = {
 			allowed = {
 				tag= SLA
 			}
-			avalible = {
+			available = {
 			
 			}
 			cancel ={
@@ -287,7 +287,7 @@ furry_porn = {
 			allowed = {
 				tag= SLA
 			}
-			avalible = {
+			available = {
 			
 			}
 			cancel ={
@@ -311,7 +311,7 @@ furry_porn = {
 			allowed = {
 				tag= SLA
 			}
-			avalible = {
+			available = {
 			
 			}
 			cancel ={
@@ -335,7 +335,7 @@ furry_porn = {
 			allowed = {
 				tag= SLA
 			}
-			avalible = {
+			available = {
 			
 			}
 			cancel ={
@@ -359,7 +359,7 @@ furry_porn = {
 			allowed = {
 				tag= SLA
 			}
-			avalible = {
+			available = {
 			
 			}
 			cancel ={
@@ -387,7 +387,7 @@ furry_porn = {
 			allowed = {
 				tag= SLA
 			}
-			avalible = {
+			available = {
 			
 			}
 			cancel ={
@@ -418,7 +418,7 @@ furry_porn = {
 			allowed = {
 				tag= SLA
 			}
-			avalible = {
+			available = {
 			
 			}
 			cancel ={
@@ -446,7 +446,7 @@ furry_porn = {
 			allowed = {
 				tag= SLA
 			}
-			avalible = {
+			available = {
 			
 			}
 			cancel ={
@@ -474,7 +474,7 @@ furry_porn = {
 			allowed = {
 				tag= SLA
 			}
-			avalible = {
+			available = {
 			
 			}
 			cancel ={
@@ -502,7 +502,7 @@ furry_porn = {
 			allowed = {
 				tag= SLA
 			}
-			avalible = {
+			available = {
 			
 			}
 			cancel ={
@@ -526,7 +526,7 @@ furry_porn = {
 			allowed = {
 				tag= SLA
 			}
-			avalible = {
+			available = {
 			
 			}
 			cancel ={
@@ -551,7 +551,7 @@ furry_porn = {
 			allowed = {
 				tag= SLA
 			}
-			avalible = {
+			available = {
 			
 			}
 			cancel ={
@@ -580,7 +580,7 @@ furry_porn = {
 			allowed = {
 				tag= SLA
 			}
-			avalible = {
+			available = {
 			
 			}
 			cancel ={
@@ -609,7 +609,7 @@ furry_porn = {
 			allowed = {
 				tag= SLA
 			}
-			avalible = {
+			available = {
 			
 			}
 			cancel ={
@@ -640,7 +640,7 @@ furry_porn = {
 			allowed = {
 				tag= SLA
 			}
-			avalible = {
+			available = {
 			
 			}
 			cancel ={
@@ -667,7 +667,7 @@ furry_porn = {
 			allowed = {
 				tag= SLA
 			}
-			avalible = {
+			available = {
 			
 			}
 			cancel ={

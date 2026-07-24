@@ -1,6 +1,6 @@
 characters = {
 	SPE_adam_the_first = {
-		name = SPE_adam_the_first
+		name = SPE_FAITH_TOOLTIP
 		portraits = {
 			civilian = {
 				large = GFX_SPE_adam_the_first
@@ -43,7 +43,7 @@ characters = {
 		}
 
 		field_marshal = {
-			traits = { thorough_planner trait_spe_krzyk}
+			traits = { thorough_planner }
 			skill=4
 			attack_skill=4
 			defense_skill=2
@@ -52,7 +52,7 @@ characters = {
 		}
 
 		country_leader = {
-			ideology = fascism
+			ideology = theocracy
 		}
 
 		advisor = {
@@ -84,7 +84,7 @@ characters = {
 			}
 		}
 		country_leader = {
-			ideology = democratic
+			ideology = theocracy
 		}
 		advisor = {
 			cost = 100
@@ -115,7 +115,7 @@ characters = {
 			}
 		}
 		country_leader = {
-			ideology = communism
+			ideology = theocracy
 		}
 		advisor = {
 			cost = 100
@@ -146,7 +146,7 @@ characters = {
 			}
 		}
 		country_leader = {
-			ideology = democratic
+			ideology = theocracy
 		}
 		advisor = {
 			cost = 200
@@ -176,7 +176,7 @@ characters = {
 			}
 		}
 		country_leader = {
-			ideology = democratic
+			ideology = theocracy
 		}
 		advisor = {
 			cost = 200
@@ -206,7 +206,7 @@ characters = {
 			}
 		}
 		country_leader = {
-			ideology = democratic
+			ideology = theocracy
 		}
 		advisor = {
 			cost = 150

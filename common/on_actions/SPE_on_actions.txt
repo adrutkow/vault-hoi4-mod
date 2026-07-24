@@ -4,12 +4,8 @@ on_actions = {
 			SPE = {
 				every_owned_state = {
 					limit = {
-						has_building = {
-							type = SPE_polish_mosque
-							level > 0
-						}
+						SPE_polish_mosque > 0
 					}
-
 					owner = {
 						add_to_variable = {
 							var = SPE_faith

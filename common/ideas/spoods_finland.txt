@@ -5,9 +5,9 @@ ideas = {
         vault_reperations_light = {
 				picture = SOV_second_five_year_plan
 			allowed = {
-				tag= spo
+				tag = spo
 			}
-			avalible = {
+			available = {
 			
 			}
 			cancel ={
@@ -34,7 +34,7 @@ ideas = {
 			allowed = {
 				tag= spo
 			}
-			avalible = {
+			available = {
 			
 			}
 			cancel ={
@@ -61,7 +61,7 @@ ideas = {
 			allowed = {
 				tag= spo
 			}
-			avalible = {
+			available = {
 			
 			}
 			cancel ={

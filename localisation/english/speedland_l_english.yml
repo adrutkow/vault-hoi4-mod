@@ -1,6 +1,6 @@
 ﻿l_english:
  # CHARACTERS
- SPE_adam_the_first:0 "Adam the First"
+ SPE_adam_the_first:0 "[GetSPEFaithValue] Adam the First"
  SPE_krzyk_brzeszczykiewicz:0 "Krzyk Brzeszczykiewicz"
  SPE_leon_whitefungus:0 "Leon Whitefungus"
  SPE_musta_hardgas:0 "Musta Hardgas"
@@ -74,4 +74,13 @@
  SPE_faith_decisions_category:0 "Religious decisions"
 
  # CUSTOM GUI
- SPE_FAITH_VALUE:0 "[?SPE_faith|0]"
+ SPE_FAITH_VALUE:0 "[GetSPEFaithValue]"
+ SPE_FAITH_TOOLTIP:0 "§HFaith§!\nCurrent Faith: §Y[?GetSPEFaithValue|0]"
+ SPE_FAITH_MORE_THAN_100:0 "More than 100"
+ SPE_FAITH_LESS_THAN_100:0 "Less than 100"
+
+ speedland.debug.t:0 "This is an event for speedland"
+ speedland.debug.d:0 "[?ROOT.SPE_faith|0]"
+ speedland.debug.a:0 "Option A"
+ speedland.debug.b:0 "Option B"
+ SPE_FAITH_DISPLAY:0 "[?ROOT.SPE_faith|0]"
