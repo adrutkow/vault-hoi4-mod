@@ -11,7 +11,7 @@ guiTypes = {
 		}
 		iconType = {
 			name ="SPE_faith_icon"
-			spriteType = "GFX_air_experience"
+			spriteType = "GFX_icon_faith"
 			position = { x= 5 y = 7 }
 			Orientation = "UPPER_LEFT"
 			alwaystransparent = yes

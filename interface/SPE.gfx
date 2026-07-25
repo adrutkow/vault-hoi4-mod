@@ -85,4 +85,15 @@ spriteTypes = {
 		texturefile = "gfx/interface/SPE/focus_SPE_bakuganbot.dds"
 	}
 
+
+	#########################
+	#		 ICONS  		#
+	#########################
+
+	spriteType = {
+		name = "GFX_icon_faith"
+		texturefile = "gfx/icons/faith_20x20.dds"
+		legacy_lazy_load = no
+	}
+
 }
