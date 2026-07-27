@@ -1,0 +1,109 @@
+﻿focus_tree = {
+	id = saltsrussia_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 10
+			tag = SAL
+		}
+	}
+	
+	default = no
+	
+	continuous_focus_position = { x = 100 y = 3000 }
+
+
+	focus = {
+		id = loss
+		icon = GFX_focus_rom_coup
+		
+		x = 3
+		y = 0
+		#relative_position_id = AST_empower_the_workers
+		
+		available = {
+			NOT = { is_in_faction_with = DUB }
+		
+		}
+			bypass = {
+
+		}
+		
+		cost = 6
+		#prerequisite = { focus = AST_workers_paradise }
+		
+	
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+		
+		  
+		   add_political_power = 125
+			
+		
+		}
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				SLM = { has_government = communism }
+				factor = 0
+			}
+		}
+		
+	}
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
