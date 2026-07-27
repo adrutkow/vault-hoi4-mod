@@ -24,7 +24,8 @@
 		#relative_position_id = AST_empower_the_workers
 		
 		available = {
-			NOT = { is_in_faction_with = DUB }
+			#TODO: add later
+			#NOT = { is_in_faction_with = DUB }
 		
 		}
 			bypass = {
@@ -51,7 +52,8 @@
 		ai_will_do = {
 			factor = 1
 			modifier = {
-				SLM = { has_government = communism }
+				#TODO: add later
+				#SLM = { has_government = communism }
 				factor = 0
 			}
 		}

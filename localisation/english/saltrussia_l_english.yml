@@ -1,4 +1,4 @@
-1_english:
+﻿l_english:
   SAL_fascism:0 "Antonian Russia"
  SAL_fascism_DEF:0 "the Antonian Russia"
  SAL_democratic:0 "Russian Federation"
@@ -32,4 +32,7 @@
  SAL:0 "Russia"
  SAL_DEF:0 "Russia"
  SAL_ADJ:0 "Russian"
- SAL_Anton:0 "Anton the 100th"
+
+ SAL_anton:0 "Anton the 100th"
+ SAL_anton_desc:0 "The goblin of Moscow"
+
