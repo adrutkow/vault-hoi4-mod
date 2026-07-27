@@ -112,7 +112,7 @@ focus_tree = {
 
 	focus = {
 		id = SPE_study_polish_mosques
-		icon = GFX_focus_SPE_bakuganbot
+		icon = focus_SPE_polish_losque
 		relative_position_id = SPE_follow_allah
 		x = 0
 		y = 1
