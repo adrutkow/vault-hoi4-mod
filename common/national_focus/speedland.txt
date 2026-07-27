@@ -16,6 +16,41 @@ focus_tree = {
 	default = no
 
 	############################
+	#### DIPLOMACY SECTION  ####
+	############################
+
+	focus = {
+		id = SPE_ally_lean_kingdom
+		icon = GFX_focus_generic_ally_leankingdom
+		x = -10
+		y = 0
+		cost = 5
+
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			
+		}
+	}
+
+	focus = {
+		id = SPE_ally_antonland
+		icon = GFX_focus_generic_ally_antonland
+		relative_position_id = SPE_ally_lean_kingdom
+		x = 2
+		y = 0
+		cost = 5
+
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			
+		}
+	}
+
+	############################
 	#### BAKUGANBOT SECTION ####
 	############################
 
@@ -25,7 +60,7 @@ focus_tree = {
 	focus = {
 		id = SPE_investigate_bakuganbot
 		icon = GFX_focus_SPE_bakuganbot
-		x = -15
+		x = -24
 		y = 0
 		cost = 5
 
@@ -112,7 +147,7 @@ focus_tree = {
 
 	focus = {
 		id = SPE_study_polish_mosques
-		icon = focus_SPE_polish_losque
+		icon = GFX_focus_SPE_polish_losque
 		relative_position_id = SPE_follow_allah
 		x = 0
 		y = 1
@@ -124,7 +159,7 @@ focus_tree = {
 			set_technology = {
 				SPE_polish_mosque_construction = 1
 			}
-			custom_effect_tooltip = SPE_unlock_temples_tt
+			custom_effect_tooltip = SPE_ct_focus_study_polish_mosques
 		}
 	}
 
@@ -150,7 +185,7 @@ focus_tree = {
 
 	focus = {
 		id = SPE_follow_allah
-		icon = GFX_focus_SPE_bakuganbot
+		icon = GFX_focus_SPE_follow_allah
 		relative_position_id = SPE_reject_unholy_technology
 		x = 5
 		y = 1
@@ -162,8 +197,9 @@ focus_tree = {
 			unlock_decision_category_tooltip = SPE_faith_decisions_category
 			add_to_variable = {
 				var = SPE_faith
-				value = 25
+				value = 50
 			}
+			custom_effect_tooltip = SPE_ct_gain_50_faith
 		}
 	}
 

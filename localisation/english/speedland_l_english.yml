@@ -84,3 +84,5 @@
  speedland.debug.a:0 "Option A"
  speedland.debug.b:0 "Option B"
  SPE_FAITH_DISPLAY:0 "[?ROOT.SPE_faith|0]"
+ SPE_ct_focus_study_polish_mosques:0 "§GUnlocks§! the §YPolish Mosque§! building."
+ SPE_ct_gain_50_faith:0 "Gain §Y50§! £GFX_icon_faith Faith."
