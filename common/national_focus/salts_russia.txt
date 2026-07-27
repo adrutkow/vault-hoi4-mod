@@ -16,10 +16,10 @@
 
 
 	focus = {
-		id = loss
-		icon = GFX_focus_rom_coup
+		id = loss_and_defeat
+		icon = GFX_focus_AFG_retire_the_uncles
 		
-		x = 3
+		x = 5
 		y = 0
 		#relative_position_id = AST_empower_the_workers
 		
@@ -32,7 +32,7 @@
 
 		}
 		
-		cost = 6
+		cost = 20
 		#prerequisite = { focus = AST_workers_paradise }
 		
 	
@@ -44,7 +44,7 @@
 		completion_reward = {
 		
 		  
-		   add_political_power = 125
+		   add_political_power = -1000
 			
 		
 		}
@@ -59,53 +59,393 @@
 		}
 		
 	}
+		
+	focus = {
+		id = a_new_era
+		icon = GFX_focus_PER_war_plan_darius
+		
+		x = 0
+		y = 1.5
+		relative_position_id = loss_and_defeat
+		
+		available = {
+			#TODO: add later
+			#NOT = { is_in_faction_with = DUB }
+		
+		}
+			bypass = {
+
+		}
+		
+		cost = 10
+		prerequisite = { focus = loss_and_defeat }
+		
 	
 
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
 
+		completion_reward = {
+		
+		  add_ideas = { new_age_1 }
+		   add_political_power = 100
+			
+		
+		}
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				#TODO: add later
+				#SLM = { has_government = communism }
+				factor = 0
+			}
+		}
+		
 
+	 }
 
+	focus = {
+		id = antonian_renaissance
+		icon = GFX_focus_CHL_protect_the_easter_island
+		
+		x = 0
+		y = 1.5
+		relative_position_id = a_new_era
+		
+		available = {
+			#TODO: add later
+			#NOT = { is_in_faction_with = DUB }
+		
+		}
+			bypass = {
 
+		}
+		
+		cost = 7
+		prerequisite = { focus = a_new_era }
+		
+	
 
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
 
+		completion_reward = {
+		
+		swap_ideas = {
+			remove_idea = new_age_1    
+			add_idea = new_age_2            
+			}
+		  
+		   add_political_power = 50
+			
+		
+		}
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				#TODO: add later
+				#SLM = { has_government = communism }
+				factor = 0
+			}
+		}
+		
 
+	 }
 
+	focus = {
+		id = antonian_age
+		icon = GFX_focus_PRC_rural_region_development
+		
+		x = -2
+		y = 1.5
+		relative_position_id = a_new_era
+		
+		available = {
+			#TODO: add later
+			#NOT = { is_in_faction_with = DUB }
+		
+		}
+			bypass = {
 
+		}
+		
+		cost = 7
+		prerequisite = { focus = a_new_era }
+		
+	
 
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
 
+		completion_reward = {
+		
+		  
+		   add_political_power = 50
+			
+		
+		}
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				#TODO: add later
+				#SLM = { has_government = communism }
+				factor = 0
+			}
+		}
+		
 
+	 }
 
+	 focus = {
+		id = antonian_golden_era
+		icon = GFX_focus_CHL_strengthen_the_central_bank
+		
+		x = 2
+		y = 1.5
+		relative_position_id = a_new_era
+		
+		available = {
+			#TODO: add later
+			#NOT = { is_in_faction_with = DUB }
+		
+		}
+			bypass = {
 
+		}
+		
+		cost = 7
+		prerequisite = { focus = a_new_era }
+		
+	
 
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
 
+		completion_reward = {
+		
+		  
+		   add_political_power = 50
+			
+		
+		}
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				#TODO: add later
+				#SLM = { has_government = communism }
+				factor = 0
+			}
+		}
+	 }
+		focus = {
+		id = antonian_cinema_industry_boom
+		icon = GFX_focus_generic_horse_studs
+		
+		x = 0
+		y = 1.5
+		relative_position_id = antonian_renaissance
+		
+		available = {
+			#TODO: add later
+			#NOT = { is_in_faction_with = DUB }
+		
+		}
+			bypass = {
 
+		}
+		
+		cost = 7
+		prerequisite = { focus = antonian_renaissance }
+		
+	
 
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
 
+		completion_reward = {
+		
+		swap_ideas = {
+			remove_idea = new_age_2    
+			add_idea = new_age_3            
+			}
+		  
+		   add_political_power = 50
+			
+		
+		}
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				#TODO: add later
+				#SLM = { has_government = communism }
+				factor = 0
+			}
+		}
+		
 
+ 		}
 
+		focus = {
+		id = antonian_cinema_industry_boom
+		icon = GFX_focus_generic_horse_studs
+		
+		x = 0
+		y = 1.5
+		relative_position_id = antonian_renaissance
+		
+		available = {
+			#TODO: add later
+			#NOT = { is_in_faction_with = DUB }
+		
+		}
+			bypass = {
 
+		}
+		
+		cost = 7
+		prerequisite = { focus = antonian_renaissance }
+		
+	
 
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
 
+		completion_reward = {
+		
+		swap_ideas = {
+			remove_idea = new_age_2    
+			add_idea = new_age_3            
+			}
+		  
+		   add_political_power = 50
+			
+		
+		}
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				#TODO: add later
+				#SLM = { has_government = communism }
+				factor = 0
+			}
+		}
+		
+	}
 
+	focus = {
+		id = antonian_new_wave_style
+		icon = GFX_focus_mex_privatisation
+		
+		x = 0
+		y = 1.5
+		relative_position_id = antonian_cinema_industry_boom
+		
+		available = {
+			#TODO: add later
+			#NOT = { is_in_faction_with = DUB }
+		
+		}
+			bypass = {
 
+		}
+		
+		cost = 7
+		prerequisite = { focus = antonian_cinema_industry_boom }
+		
+	
 
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
 
+		completion_reward = {
+		
+		swap_ideas = {
+			remove_idea = new_age_3    
+			add_idea = new_age_4            
+			}
+		  
+		  
+			
+		
+		}
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				#TODO: add later
+				#SLM = { has_government = communism }
+				factor = 0
+			}
+		}
+		
+	}
+	focus = {
+		id = antonian_memes
+		icon = GFX_focus_smiling_buddha
+		
+		x = 0
+		y = 1.5
+		relative_position_id = antonian_new_wave_style
+		
+		available = {
+			#TODO: add later
+			#NOT = { is_in_faction_with = DUB }
+		
+		}
+			bypass = {
 
+		}
+		
+		cost = 7
+		prerequisite = { focus = antonian_new_wave_style }
+		
+	
 
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+		completion_reward = {
+		
+		swap_ideas = {
+			remove_idea = new_age_4    
+			add_idea = new_age_5            
+			}
+		  
+		  
+			
+		
+		}
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				#TODO: add later
+				#SLM = { has_government = communism }
+				factor = 0
+			}
+		}
+		
+	}
 
 
 
 }
+
+     
+	 
+  
+
