@@ -16,13 +16,81 @@ focus_tree = {
 	default = no
 
 	############################
+	####  MILITARY SECTION  ####
+	############################
+
+	#TODO: make it give cheaper doctrine or whatever
+	focus = {
+		id = SPE_war_efforts
+		icon = GFX_focus_SWI_issue_war_bonds
+		x = -8
+		y = 0
+		cost = 5
+
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			set_variable = {
+				var = SPE_bakuganbot_investigated
+				value = 1
+			}
+		}
+	}
+
+	#TODO: idk
+	focus = {
+		id = SPE_weaponize_strawberry_elephant
+		icon = GFX_focus_weaponize_strawberry_elephant
+		relative_position_id = SPE_war_efforts
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = SPE_war_efforts
+		}
+		cost = 5
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			set_variable = {
+				var = SPE_bakuganbot_investigated
+				value = 1
+			}
+		}
+	}
+
+	#TODO: make it give +10% defense or something
+	focus = {
+		id = SPE_gun_turrets
+		icon = GFX_focus_gun_turrets
+		relative_position_id = SPE_war_efforts
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = SPE_war_efforts
+		}
+		cost = 5
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			set_variable = {
+				var = SPE_bakuganbot_investigated
+				value = 1
+			}
+		}
+	}
+
+
+	############################
 	#### DIPLOMACY SECTION  ####
 	############################
 
 	focus = {
 		id = SPE_ally_lean_kingdom
 		icon = GFX_focus_generic_ally_leankingdom
-		x = -10
+		x = -16
 		y = 0
 		cost = 5
 
@@ -60,7 +128,7 @@ focus_tree = {
 	focus = {
 		id = SPE_investigate_bakuganbot
 		icon = GFX_focus_SPE_bakuganbot
-		x = -24
+		x = -30
 		y = 0
 		cost = 5
 
@@ -305,7 +373,7 @@ focus_tree = {
 	focus = {
 		id = SPE_start_bakuganbot_repairs
 		icon = GFX_focus_SPE_bakuganbot
-		x = -1
+		x = -5
 		y = 1
 		cost = 5
 		relative_position_id = SPE_investigate_bakuganbot
@@ -347,7 +415,10 @@ focus_tree = {
 		y = 1
 		cost = 5
 		prerequisite = { focus = SPE_start_bakuganbot_repairs }
-		mutually_exclusive = { focus = SPE_bakuganbot_repair_ai_module }
+		mutually_exclusive = {
+			focus = SPE_bakuganbot_repair_ai_module 
+			focus = SPE_bakuganbot_repair_weapons_module
+		}
 		ai_will_do = {
 			factor = 10
 		}
@@ -365,7 +436,10 @@ focus_tree = {
 		y = 1
 		cost = 5
 		prerequisite = { focus = SPE_start_bakuganbot_repairs }
-		mutually_exclusive = { focus = SPE_bakuganbot_repair_ai_module }
+		mutually_exclusive = {
+			focus = SPE_bakuganbot_repair_ai_module
+			focus = SPE_bakuganbot_repair_automation_module
+		}
 		ai_will_do = {
 			factor = 10
 		}
@@ -429,6 +503,39 @@ focus_tree = {
 		}
 	}
 
+	focus = {
+		id = SPE_bakuganbot_extract_steel
+		icon = GFX_focus_generic_steel
+		relative_position_id = SPE_salvage_bakuganbot_parts
+		x = 0
+		y = 1
+		cost = 5
+		prerequisite = { focus = SPE_salvage_bakuganbot_parts }
+		ai_will_do = {
+			factor = 10
+		}
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+
+	focus = {
+		id = SPE_bakuganbot_extract_aluminum
+		icon = GFX_focus_generic_aluminum
+		relative_position_id = SPE_salvage_bakuganbot_parts
+		x = -2
+		y = 1
+		cost = 5
+		prerequisite = { focus = SPE_salvage_bakuganbot_parts }
+		ai_will_do = {
+			factor = 10
+		}
+		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_RESEARCH }
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
 
 	############################
 	#### INDUSTRIAL SECTION ####

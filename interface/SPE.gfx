@@ -109,6 +109,17 @@ spriteTypes = {
 		texturefile = "gfx/interface/focus_invite_antonland.dds"
 	}
 
+	# Weaponize strawberry elephant
+	spriteType = {
+		name = GFX_focus_weaponize_strawberry_elephant
+		texturefile = "gfx/interface/SPE/focus_SPE_strawberry_war_elephants.dds"
+	}
+
+	# Gun turrets
+	spriteType = {
+		name = GFX_focus_gun_turrets
+		texturefile = "gfx/interface/SPE/focus_SPE_gun_turrets.dds"
+	}
 
 	#########################
 	#		 ICONS  		#
