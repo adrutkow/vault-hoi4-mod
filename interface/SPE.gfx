@@ -121,6 +121,89 @@ spriteTypes = {
 		texturefile = "gfx/interface/SPE/focus_SPE_gun_turrets.dds"
 	}
 
+	spriteType = {
+		name = GFX_focus_advanced_circuits
+		texturefile = "gfx/interface/SPE/focus_SPE_advanced_circuits.dds"
+	}
+
+	spriteType = {
+		name = GFX_focus_advanced_oil_processing
+		texturefile = "gfx/interface/SPE/focus_SPE_advanced_oil_processing.dds"
+	}
+
+	spriteType = {
+		name = GFX_focus_advanced_processing_units
+		texturefile = "gfx/interface/SPE/focus_SPE_advanced_processing_units.dds"
+	}
+
+	spriteType = {
+		name = GFX_focus_armor_1
+		texturefile = "gfx/interface/SPE/focus_SPE_armor_1.dds"
+	}
+
+	spriteType = {
+		name = GFX_focus_armor_2
+		texturefile = "gfx/interface/SPE/focus_SPE_armor_2.dds"
+	}
+
+	spriteType = {
+		name = GFX_focus_armor_3
+		texturefile = "gfx/interface/SPE/focus_SPE_armor_3.dds"
+	}
+
+	spriteType = {
+		name = GFX_focus_mech_armor
+		texturefile = "gfx/interface/SPE/focus_SPE_mech_armor.dds"
+	}
+
+	spriteType = {
+		name = GFX_focus_mining_drill_1
+		texturefile = "gfx/interface/SPE/focus_SPE_mining_drill_1.dds"
+	}
+
+	spriteType = {
+		name = GFX_focus_mining_drill_2
+		texturefile = "gfx/interface/SPE/focus_SPE_mining_drill_2.dds"
+	}
+
+	# Efficiency
+	spriteType = {
+		name = GFX_focus_module_1
+		texturefile = "gfx/interface/SPE/focus_SPE_module_1.dds"
+	}
+
+	# Productivity
+	spriteType = {
+		name = GFX_focus_module_2
+		texturefile = "gfx/interface/SPE/focus_SPE_module_2.dds"
+	}
+
+	# Speed
+	spriteType = {
+		name = GFX_focus_module_3
+		texturefile = "gfx/interface/SPE/focus_SPE_module_3.dds"
+	}
+
+	spriteType = {
+		name = GFX_focus_military_1
+		texturefile = "gfx/interface/SPE/focus_SPE_military_1.dds"
+	}
+
+	spriteType = {
+		name = GFX_focus_military_2
+		texturefile = "gfx/interface/SPE/focus_SPE_military_2.dds"
+	}
+
+	spriteType = {
+		name = GFX_focus_rocketry
+		textureFile = "gfx/interface/SPE/focus_SPE_rocketry.dds"
+	}
+
+	spriteType = {
+		name = GFX_stronger_explosives
+		textureFile = "gfx/interface/SPE/focus_SPE_stronger_explosives.dds"
+	}
+
 	#########################
 	#		 ICONS  		#
 	#########################
