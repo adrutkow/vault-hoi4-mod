@@ -1,3 +1,5 @@
 SPE = "countries/Speedland.txt"
 SLA = "countries/SlavGreece.txt"
 SAL = "countries/SaltRus.txt"
+DUB = "countries/Dubstepland.txt"
+BIT = "countries/Biters.txt"

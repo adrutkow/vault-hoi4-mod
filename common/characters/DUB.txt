@@ -1,0 +1,34 @@
+characters = {
+	DUB_albanian_terumi = {
+		name = DUB_albanian_terumi
+		portraits = {
+			civilian = {
+				large = GFX_DUB_albanian_terumi
+				small = GFX_idea_DUB_albanian_terumi
+			}
+		}
+		country_leader = {
+			ideology = oligarchism
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = DUB_albanian_terumi
+			ledger = army
+			allowed = {
+				original_tag = DUB
+			}
+			available = {
+
+			}
+			traits = {
+				
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+}
+

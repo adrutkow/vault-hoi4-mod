@@ -132,7 +132,7 @@ spriteTypes = {
 	}
 
 	spriteType = {
-		name = GFX_focus_advanced_processing_units
+		name = GFX_focus_processing_units
 		texturefile = "gfx/interface/SPE/focus_SPE_advanced_processing_units.dds"
 	}
 
@@ -200,9 +200,40 @@ spriteTypes = {
 	}
 
 	spriteType = {
-		name = GFX_stronger_explosives
+		name = GFX_focus_stronger_explosives
 		textureFile = "gfx/interface/SPE/focus_SPE_stronger_explosives.dds"
 	}
+
+	spriteType = {
+		name = GFX_focus_automation_1
+		textureFile = "gfx/interface/SPE/focus_SPE_automation_1.dds"
+	}
+
+	spriteType = {
+		name = GFX_focus_automation_2
+		textureFile = "gfx/interface/SPE/focus_SPE_automation_2.dds"
+	}
+
+	spriteType = {
+		name = GFX_focus_automation_3
+		textureFile = "gfx/interface/SPE/focus_SPE_automation_3.dds"
+	}
+
+	spriteType = {
+		name = GFX_focus_electronics
+		textureFile = "gfx/interface/SPE/focus_SPE_electronics.dds"
+	}
+
+	spriteType = {
+		name = GFX_focus_mining_drill_1
+		textureFile = "gfx/interface/SPE/focus_SPE_mining_drill_1.dds"
+	}
+
+	spriteType = {
+		name = GFX_focus_quantum_processing
+		textureFile = "gfx/interface/SPE/focus_SPE_quantum_processing.dds"
+	}
+	
 
 	#########################
 	#		 ICONS  		#
