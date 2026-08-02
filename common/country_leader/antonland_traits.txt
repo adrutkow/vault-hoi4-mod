@@ -1,0 +1,11 @@
+leader_traits = {
+
+    trait_sal_joyrge = {
+        random = no
+		sprite = 13
+
+		democratic_drift = 0.1
+        weekly_manpower = 10000
+    }
+	
+}

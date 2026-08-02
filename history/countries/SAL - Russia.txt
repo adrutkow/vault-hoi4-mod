@@ -5,6 +5,7 @@ set_technology = {
 	infantry_weapons = 0
 }
 
+recruit_character = SAL_joyrge_joyd
 #recruit_character = SOV_ar
 #recruit_character = SOV_acr
 #recruit_character = SOV_mt

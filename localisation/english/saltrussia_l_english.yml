@@ -1,8 +1,8 @@
 ﻿l_english:
   SAL_fascism:0 "Antonian Russia"
  SAL_fascism_DEF:0 "the Antonian Russia"
- SAL_democratic:0 "Russian Federation"
- SAL_democratic_DEF:0 "the Russian Federation"
+ SAL_democratic:0 "KFC REVOLUTION"
+ SAL_democratic_DEF:0 "the KFC REVOLUTION"
  SAL_neutrality:0 "Russia"
  SAL_neutrality_DEF:0 "Russia"
  SAL_communism:0 "Soviet Union"
@@ -33,6 +33,13 @@
  SAL_DEF:0 "Russia"
  SAL_ADJ:0 "Russian"
 
+ SAL_joyrge_joyd:0 "Joyrge Joyd"
+ SAL_joyrge_joyd_desc:0 "THE LEADER OF THE KFC "
+
  SAL_anton:0 "Anton the 100th"
  SAL_anton_desc:0 "The goblin of Moscow"
+
+
+
+
 

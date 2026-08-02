@@ -1,0 +1,32 @@
+characters = {
+	sal_joyrge_joyd = {
+		name = SAL_KFC_TOOLTIP
+		portraits = {
+			civilian = {
+				large = GFX_SAL_joyrge_joyd
+				small = GFX_idea_SAL_joyrge_joyd
+			}
+		}
+		country_leader = {
+			ideology = democratic
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = sal_joyrge_joyd
+			ledger = army
+			allowed = {
+				original_tag = SAL
+			}
+			available = {
+
+			}
+			traits = {
+				
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+}
