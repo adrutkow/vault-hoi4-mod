@@ -82,33 +82,28 @@ focus = {
 		#prerequisite = { focus = AST_workers_paradise }
 		mutually_exclusive = { focus = loss_and_defeat }
 		
-	
-
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = no
 
 		completion_reward = {
-		
-		  
-		   set_politics = {
-       	 ruling_party = democratic  # Options: fascism, democratic, communism, neutrality
-       	 elections_allowed = yes   # Set to 'yes' if shifting to democratic
-	   	 }
-   		 add_popularity = {
-   	     ideology = democratic
-     	   popularity = 0.40       # Adds 40% party popularity to match the new ruling party
-   		 }
+			set_politics = {
+				ruling_party = democratic  # Options: fascism, democratic, communism, neutrality
+				elections_allowed = yes   # Set to 'yes' if shifting to democratic
+			}
+			add_popularity = {
+				ideology = democratic
+				popularity = 0.40       # Adds 40% party popularity to match the new ruling party
+			}
 			add_country_leader_role = {
-            character = sal_joyrge_joyd
-            promote_leader = yes
-            country_leader = {
-                ideology = democratic_ideology
-                expire = "1965.1.1.1"
-                traits = { trait_sal_joyrge }
-            }
-        }
-		
+				character = SAL_joyrge_joyd
+				promote_leader = yes
+				country_leader = {
+					ideology = conservatism
+					expire = "1965.1.1.1"
+					traits = { trait_sal_joyrge }
+				}
+			}
 		}
 		
 		ai_will_do = {
@@ -119,7 +114,6 @@ focus = {
 				factor = -10
 			}
 		}
-		
 	}
 		
 	focus = {

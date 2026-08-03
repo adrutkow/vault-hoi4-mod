@@ -1,6 +1,6 @@
 characters = {
 	SPE_adam_the_first = {
-		name = SPE_FAITH_TOOLTIP
+		name = SPE_adam_the_first
 		portraits = {
 			civilian = {
 				large = GFX_SPE_adam_the_first

@@ -1,6 +1,6 @@
 characters = {
-	sal_joyrge_joyd = {
-		name = SAL_KFC_TOOLTIP
+	SAL_joyrge_joyd = {
+		name = SAL_joyrge_joyd
 		portraits = {
 			civilian = {
 				large = GFX_SAL_joyrge_joyd
@@ -8,12 +8,17 @@ characters = {
 			}
 		}
 		country_leader = {
-			ideology = democratic
+			ideology = conservatism
+
+			traits = {
+				trait_sal_joyrge
+			}
+
 		}
 		advisor = {
 			cost = 100
 			slot = theorist
-			idea_token = sal_joyrge_joyd
+			idea_token = SAL_joyrge_joyd
 			ledger = army
 			allowed = {
 				original_tag = SAL
