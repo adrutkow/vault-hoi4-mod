@@ -14,7 +14,7 @@
 	
 	continuous_focus_position = { x = 100 y = 3000 }
 
-focus = {
+	focus = {
 		id = kill_dubstep_land
 		icon = GFX_focus_AFG_anti_malaria
 		
@@ -115,6 +115,98 @@ focus = {
 			}
 		}
 	}
+
+	focus = {
+		id = six_seven_tasty_crousty
+		icon = GFX_SOV_a_global_class_struggle_ccp_2d_sov_compatibility
+		
+		x = 0
+		y = 1.5
+
+		relative_position_id = start_the_kfc_revolution
+		
+		available = {
+			#TODO: add later
+			#NOT = { is_in_faction_with = DUB }
+		
+		}
+			bypass = {
+
+		}
+		
+		cost = 10
+		prerequisite = { focus = start_the_kfc_revolution }
+		#mutually_exclusive = { focus = start_the_kfc_revolution }
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			
+			add_popularity = {
+				ideology = democratic
+				popularity = 0.90       # Adds 40% party popularity to match the new ruling party
+			}
+			
+		}
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				#TODO: add later
+				#SLM = { has_government = communism }
+				factor = -10
+			}
+		}
+	}
+	focus = {
+		id = kill_Speedland_reclaim_kfc
+		icon = GFX_SOV_a_global_class_struggle_ccp_2d_sov_compatibility
+		
+		x = 0
+		y = 1.5
+
+		relative_position_id = six_seven_tasty_crousty
+		
+		available = {
+			#TODO: add later
+			#NOT = { is_in_faction_with = DUB }
+		
+		}
+			bypass = {
+
+		}
+		
+		cost = 10
+		prerequisite = { focus = six_seven_tasty_crousty }
+		#mutually_exclusive = { focus = start_the_kfc_revolution }
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			
+			create_wargoal = {
+				target = SPE #TODO: add laterDUB
+				type = puppet_wargoal_focus
+				expire = 0 
+			}
+		
+		}
+			
+		
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				#TODO: add later
+				#SLM = { has_government = communism }
+				factor = -10
+			}
+		}
+	}
 		
 	focus = {
 		id = a_new_era
@@ -181,6 +273,7 @@ focus = {
 		
 		cost = 20
 		#prerequisite = { focus = AST_workers_paradise }
+		mutually_exclusive = { focus = start_the_kfc_revolution }
 		
 	
 
@@ -590,9 +683,10 @@ focus = {
 
 
 
-}
+ 
 
      
 	 
   
 
+}

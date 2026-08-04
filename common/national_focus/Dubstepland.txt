@@ -10,4 +10,53 @@ focus_tree = {
 			tag = DUB
 		}
 	}
+
+	focus = {
+		id = kill_dubstep_land
+		icon = GFX_focus_AFG_anti_malaria
+		
+		x = 0
+		y = 0
+		#relative_position_id = kill_dubstep_land
+		
+		available = {
+			#TODO: add later
+			#NOT = { is_in_faction_with = DUB }
+		
+		}
+			bypass = {
+
+		}
+		
+		cost = 10
+		#prerequisite = { focus = loss_and_defeat }
+		
+	
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+		create_wargoal = {
+				target = DUB #TODO: add laterDUB
+				type = puppet_wargoal_focus
+				expire = 0 
+			}
+		
+		}
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				#TODO: add later
+				#SLM = { has_government = communism }
+				factor = 0
+			}
+		}
+		
+
+	}
+
+	
 }
