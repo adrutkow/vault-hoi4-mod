@@ -191,7 +191,7 @@ spriteTypes = {
 
 	spriteType = {
 		name = GFX_focus_military_2
-		texturefile = "gfx/interface/SPE/focus_SPE_military_2.dds"
+		texturefile = "gfx/interface/SPE/focus_SPE_military_1.dds"
 	}
 
 	spriteType = {

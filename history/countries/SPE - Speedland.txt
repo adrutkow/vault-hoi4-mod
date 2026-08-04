@@ -1,5 +1,5 @@
 ﻿capital = 85
-oob = "POL_1936"
+oob = "SPE_1936"
 # Starting tech
 set_technology = {
 	infantry_weapons = 0

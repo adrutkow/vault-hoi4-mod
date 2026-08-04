@@ -1,5 +1,5 @@
 ﻿capital = 731
-set_oob = POL_1936 #TODO: add later SLA_1936
+set_oob = SLA_1936
 
 
 
