@@ -6,4 +6,17 @@ technologies = {
             level = 1
         }
     }
+
+    SPE_power_armor_tech = {
+        research_cost = 2
+        start_year = 1938
+
+        enable_equipments = {
+            SPE_power_armor_equipment_1
+        }
+
+        enable_subunits = {
+            SPE_power_armor_infantry
+        }
+    }
 }

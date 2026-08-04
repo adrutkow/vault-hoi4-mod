@@ -337,6 +337,9 @@ focus_tree = {
 				var = SPE_bakuganbot_investigated
 				value = 1
 			}
+			set_technology = {
+        		SPE_power_armor_tech = 1
+    		}
 		}
 	}
 
