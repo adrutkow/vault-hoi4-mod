@@ -245,4 +245,73 @@ spriteTypes = {
 		legacy_lazy_load = no
 	}
 
+
+	#########################
+	#		  MISC			#
+	#########################
+
+	spriteType = {
+		name = "GFX_SPE_infantry_weapons0_medium"
+		texturefile = "gfx/interface/SPE/spe_infantry_weapons0.dds"
+	}
+
+	spriteType = {
+		name = "GFX_SPE_infantry_weapons1_medium"
+		texturefile = "gfx/interface/SPE/spe_infantry_weapons1.dds"
+	}
+
+	spriteType = {
+		name = "GFX_SPE_infantry_weapons2_medium"
+		texturefile = "gfx/interface/SPE/spe_improved_infantry_weapons.dds"
+	}
+
+	spriteType = {
+		name = "GFX_SPE_infantry_weapons3_medium"
+		texturefile = "gfx/interface/SPE/spe_advanced_infantry_weapons.dds"
+	}
+
+    spriteType = {
+        name = "GFX_SPE_power_armor_equipment_0_medium"
+        texturefile = "gfx/interface/SPE/spe_power_armor_equipment0.dds"
+    }
+
+    spriteType = {
+        name = "GFX_SPE_power_armor_equipment_1_medium"
+        texturefile = "gfx/interface/SPE/spe_power_armor_equipment1.dds"
+    }
+
+    spriteType = {
+        name = "GFX_SPE_power_armor_equipment_2_medium"
+        texturefile = "gfx/interface/SPE/spe_power_armor_equipment2.dds"
+    }
+
+    spriteType = {
+        name = "GFX_SPE_power_armor_equipment_3_medium"
+        texturefile = "gfx/interface/SPE/spe_power_armor_equipment3.dds"
+    }
+
+	spriteType = {
+    	name = "GFX_unit_power_armor_infantry_icon_medium"
+    	texturefile = "gfx/interface/SPE/unit_power_armor_icon.dds"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+    	name = "GFX_group_power_armor_icon"
+    	texturefile = "gfx/interface/SPE/unit_power_armor_icon.dds"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+    	name = "GFX_unit_power_armor_infantry_icon_medium_white"
+    	texturefile = "gfx/interface/SPE/onmap_unit_power_armor_icon.dds"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_unit_power_armor_infantry_icon_small"
+		texturefile = "gfx/interface/SPE/unit_powerarmor_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
 }

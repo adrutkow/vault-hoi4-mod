@@ -5,7 +5,7 @@ sub_units = {
 
         priority = 600
         #TODO: TEMP, SET NO LATER
-        active = yes
+        active = no
 
         group = infantry
         type = {

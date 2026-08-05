@@ -338,7 +338,7 @@ focus_tree = {
 				value = 1
 			}
 			set_technology = {
-        		SPE_power_armor_tech = 1
+        		SPE_power_armor1_tech = 1
     		}
 		}
 	}
@@ -406,10 +406,34 @@ focus_tree = {
 			factor = 10
 		}
 		completion_reward = {
+			set_technology = {
+        		SPE_power_armor2_tech = 1
+    		}
+		}
+	}
+
+
+	focus = {
+		id = SPE_armor_3
+		icon = GFX_focus_armor_3
+		relative_position_id = SPE_war_efforts
+		x = 2
+		y = 7
+		prerequisite = {
+			focus = SPE_armor_2
+		}
+		cost = 5
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
 			set_variable = {
 				var = SPE_bakuganbot_investigated
 				value = 1
 			}
+			set_technology = {
+        		SPE_power_armor3_tech = 1
+    		}
 		}
 	}
 
@@ -434,26 +458,6 @@ focus_tree = {
 		}
 	}
 
-	focus = {
-		id = SPE_armor_3
-		icon = GFX_focus_armor_3
-		relative_position_id = SPE_war_efforts
-		x = 2
-		y = 7
-		prerequisite = {
-			focus = SPE_armor_2
-		}
-		cost = 5
-		ai_will_do = {
-			factor = 10
-		}
-		completion_reward = {
-			set_variable = {
-				var = SPE_bakuganbot_investigated
-				value = 1
-			}
-		}
-	}
 
 	focus = {
 		id = SPE_military_3
