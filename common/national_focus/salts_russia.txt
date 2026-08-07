@@ -14,6 +14,54 @@
 	
 	continuous_focus_position = { x = 100 y = 3000 }
 
+focus = {
+		id = kill_Speedland_reclaim_kfc
+		icon = GFX_SOV_a_global_class_struggle_ccp_2d_sov_compatibility
+		
+		x = 2
+		y = 0
+
+		#relative_position_id = six_seven_tasty_crousty
+		
+		available = {
+			#TODO: add later
+			#NOT = { is_in_faction_with = DUB }
+		
+		}
+			bypass = {
+
+		}
+		
+		cost = 10
+		#prerequisite = { focus = six_seven_tasty_crousty }
+		#mutually_exclusive = { focus = start_the_kfc_revolution }
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			
+			create_wargoal = {
+				target = SPE #TODO: add laterDUB
+				type = puppet_wargoal_focus
+				expire = 0 
+			}
+		
+		}
+			
+		
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				#TODO: add later
+				#SLM = { has_government = communism }
+				factor = -10
+			}
+		}
+	}
+
 	focus = {
 		id = kill_dubstep_land
 		icon = GFX_focus_AFG_anti_malaria
@@ -61,11 +109,11 @@
 
 	 }
 
-	focus = {
-		id = start_the_kfc_revolution
+	 focus = {
+		id = Rise_of_the_Antonians
 		icon = GFX_SOV_a_global_class_struggle_ccp_2d_sov_compatibility
 		
-		x = 11
+		x = 18
 		y = 0
 		#relative_position_id = AST_empower_the_workers
 		
@@ -81,6 +129,64 @@
 		cost = 10
 		#prerequisite = { focus = AST_workers_paradise }
 		mutually_exclusive = { focus = loss_and_defeat }
+		mutually_exclusive = { focus = start_the_kfc_revolution }
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			set_politics = {
+				ruling_party = democratic  # Options: fascism, democratic, communism, neutrality
+				elections_allowed = yes   # Set to 'yes' if shifting to democratic
+			}
+			add_popularity = {
+				ideology = democratic
+				popularity = 0.40       # Adds 40% party popularity to match the new ruling party
+			}
+			add_country_leader_role = {
+				character = SAL_joyrge_joyd
+				promote_leader = yes
+				country_leader = {
+					ideology = conservatism
+					expire = "1965.1.1.1"
+					traits = { trait_sal_joyrge }
+				}
+			}
+		}
+		
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				#TODO: add later
+				#SLM = { has_government = communism }
+				factor = -10
+			}
+		}
+	}
+
+	focus = {
+		id = start_the_kfc_revolution
+		icon = GFX_SOV_a_global_class_struggle_ccp_2d_sov_compatibility
+		
+		x = 12
+		y = 0
+		#relative_position_id = AST_empower_the_workers
+		
+		available = {
+			#TODO: add later
+			#NOT = { is_in_faction_with = DUB }
+		
+		}
+			bypass = {
+
+		}
+		
+		cost = 10
+		#prerequisite = { focus = AST_workers_paradise }
+		mutually_exclusive = { focus = loss_and_defeat }
+		mutually_exclusive = { focus = Rise_of_the_Antonians }
+		mutually_exclusive = { focus = start_the_kfc_revolution }
 		
 		cancel_if_invalid = yes
 		continue_if_invalid = no
@@ -160,8 +266,9 @@
 			}
 		}
 	}
+
 	focus = {
-		id = kill_Speedland_reclaim_kfc
+		id = the_great_kfc_wars
 		icon = GFX_SOV_a_global_class_struggle_ccp_2d_sov_compatibility
 		
 		x = 0
@@ -274,6 +381,7 @@
 		cost = 20
 		#prerequisite = { focus = AST_workers_paradise }
 		mutually_exclusive = { focus = start_the_kfc_revolution }
+		mutually_exclusive = { focus = Rise_of_the_Antonians }
 		
 	
 

@@ -34,4 +34,40 @@ characters = {
 			}
 		}
 	}
+
+	SAL_Antosha = {
+		name = SAL_Antosha
+		portraits = {
+			civilian = {
+				large = GFX_SAL_antosha
+				small = GFX_idea_SAL_Antosha
+			}
+		}
+		country_leader = {
+			ideology = socialism
+
+			traits = {
+				trait_sal_antosha
+			}
+
+		}
+		advisor = {
+			cost = 100
+			slot = theorist
+			idea_token = SAL_Antosha
+			ledger = army
+			allowed = {
+				original_tag = SAL
+			}
+			available = {
+
+			}
+			traits = {
+				
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
 }
