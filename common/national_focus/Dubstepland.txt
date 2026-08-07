@@ -50,7 +50,7 @@ focus_tree = {
 			factor = 1
 			modifier = {
 				#TODO: add later
-				#SLM = { has_government = communism }
+				#GER = { has_government = communism }
 				factor = 0
 			}
 		}
