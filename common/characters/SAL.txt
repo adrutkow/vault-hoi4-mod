@@ -51,23 +51,23 @@ characters = {
 			}
 
 		}
-		advisor = {
-			cost = 100
-			slot = theorist
-			idea_token = SAL_Antosha
-			ledger = army
-			allowed = {
-				original_tag = SAL
-			}
-			available = {
+		# advisor = {
+		# 	cost = 100
+		# 	slot = theorist
+		# 	idea_token = SAL_Antosha
+		# 	ledger = army
+		# 	allowed = {
+		# 		original_tag = SAL
+		# 	}
+		# 	available = {
 
-			}
-			traits = {
+		# 	}
+		# 	traits = {
 				
-			}
-			ai_will_do = {
-				factor = 1.000
-			}
-		}
+		# 	}
+		# 	ai_will_do = {
+		# 		factor = 1.000
+		# 	}
+		# }
 	}
 }

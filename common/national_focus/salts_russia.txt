@@ -101,7 +101,7 @@ focus = {
 			factor = 1
 			modifier = {
 				#TODO: add later
-				#GER = { has_government = communism }
+				#SLM = { has_government = communism }
 				factor = 0
 			}
 		}
@@ -137,20 +137,20 @@ focus = {
 
 		completion_reward = {
 			set_politics = {
-				ruling_party = democratic  # Options: fascism, democratic, communism, neutrality
+				ruling_party = communism  # Options: fascism, democratic, communism, neutrality
 				elections_allowed = yes   # Set to 'yes' if shifting to democratic
 			}
 			add_popularity = {
-				ideology = democratic
+				ideology = communism
 				popularity = 0.40       # Adds 40% party popularity to match the new ruling party
 			}
 			add_country_leader_role = {
-				character = SAL_joyrge_joyd
+				character = SAL_Antosha
 				promote_leader = yes
 				country_leader = {
-					ideology = conservatism
+					ideology = socialism
 					expire = "1965.1.1.1"
-					traits = { trait_sal_joyrge }
+					traits = { trait_sal_Antosha }
 				}
 			}
 		}
@@ -195,7 +195,7 @@ focus = {
 		completion_reward = {
 			set_politics = {
 				ruling_party = democratic  # Options: fascism, democratic, communism, neutrality
-				elections_allowed = yes   # Set to 'yes' if shifting to democratic
+				elections_allowed = yes   # Set to 'yes' if shifting to communism
 			}
 			add_popularity = {
 				ideology = democratic
@@ -216,7 +216,7 @@ focus = {
 			factor = 1
 			modifier = {
 				#TODO: add later
-				#GER = { has_government = communism }
+				#SLM = { has_government = communism }
 				factor = -10
 			}
 		}
@@ -261,7 +261,7 @@ focus = {
 			factor = 1
 			modifier = {
 				#TODO: add later
-				#GER = { has_government = communism }
+				#SLM = { has_government = communism }
 				factor = -10
 			}
 		}
@@ -309,7 +309,7 @@ focus = {
 			factor = 1
 			modifier = {
 				#TODO: add later
-				#GER = { has_government = communism }
+				#SLM = { has_government = communism }
 				factor = -10
 			}
 		}
@@ -353,7 +353,7 @@ focus = {
 			factor = 1
 			modifier = {
 				#TODO: add later
-				#GER = { has_government = communism }
+				#SLM = { has_government = communism }
 				factor = 0
 			}
 		}
@@ -401,7 +401,7 @@ focus = {
 			factor = 1
 			modifier = {
 				#TODO: add later
-				#GER = { has_government = communism }
+				#SLM = { has_government = communism }
 				factor = 0
 			}
 		}
@@ -446,7 +446,7 @@ focus = {
 			factor = 1
 			modifier = {
 				#TODO: add later
-				#GER = { has_government = communism }
+				#SLM = { has_government = communism }
 				factor = 0
 			}
 		}
@@ -496,7 +496,7 @@ focus = {
 			factor = 1
 			modifier = {
 				#TODO: add later
-				#GER = { has_government = communism }
+				#SLM = { has_government = communism }
 				factor = 0
 			}
 		}
@@ -542,7 +542,7 @@ focus = {
 			factor = 1
 			modifier = {
 				#TODO: add later
-				#GER = { has_government = communism }
+				#SLM = { has_government = communism }
 				factor = 0
 			}
 		}
@@ -588,7 +588,7 @@ focus = {
 			factor = 1
 			modifier = {
 				#TODO: add later
-				#GER = { has_government = communism }
+				#SLM = { has_government = communism }
 				factor = 0
 			}
 		}
@@ -635,7 +635,7 @@ focus = {
 			factor = 1
 			modifier = {
 				#TODO: add later
-				#GER = { has_government = communism }
+				#SLM = { has_government = communism }
 				factor = 0
 			}
 		}
@@ -685,7 +685,7 @@ focus = {
 			factor = 1
 			modifier = {
 				#TODO: add later
-				#GER = { has_government = communism }
+				#SLM = { has_government = communism }
 				factor = 0
 			}
 		}
@@ -734,7 +734,7 @@ focus = {
 			factor = 1
 			modifier = {
 				#TODO: add later
-				#GER = { has_government = communism }
+				#SLM = { has_government = communism }
 				factor = 0
 			}
 		}
@@ -782,7 +782,7 @@ focus = {
 			factor = 1
 			modifier = {
 				#TODO: add later
-				#GER = { has_government = communism }
+				#SLM = { has_government = communism }
 				factor = 0
 			}
 		}
