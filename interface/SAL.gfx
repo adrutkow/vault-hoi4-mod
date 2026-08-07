@@ -15,12 +15,13 @@ spriteTypes = {
         texturefile = gfx/interface/SAL/idea_SAL_joyrge_joyd.dds
     }
 
+    # Antosha
     spriteType = {
         name = GFX_SAL_Antosha
         texturefile = gfx/leaders/SAL/portrait_SAL_antosha.dds
     }
     spriteType = {
-    name = GFX_idea_SAL_Antosha
+        name = GFX_idea_SAL_Antosha
         texturefile = gfx/interface/SAL/idea_SAL_Antosha.dds
     }
 
