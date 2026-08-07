@@ -44,7 +44,7 @@ characters = {
 			}
 		}
 		country_leader = {
-			ideology = socialism
+			ideology = marxism
 
 			traits = {
 				trait_sal_antosha

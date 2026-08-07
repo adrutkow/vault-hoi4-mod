@@ -52,7 +52,7 @@ characters = {
 		}
 
 		country_leader = {
-			ideology = theocracy
+			ideology = nazism
 		}
 
 		advisor = {
@@ -84,7 +84,7 @@ characters = {
 			}
 		}
 		country_leader = {
-			ideology = theocracy
+			ideology = socialism
 		}
 		advisor = {
 			cost = 100

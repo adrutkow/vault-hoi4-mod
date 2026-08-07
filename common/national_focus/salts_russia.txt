@@ -144,15 +144,17 @@ focus = {
 				ideology = communism
 				popularity = 0.40       # Adds 40% party popularity to match the new ruling party
 			}
-			add_country_leader_role = {
-				character = SAL_Antosha
-				promote_leader = yes
-				country_leader = {
-					ideology = socialism
-					expire = "1965.1.1.1"
-					traits = { trait_sal_Antosha }
-				}
-			}
+
+			promote_character = SAL_Antosha
+			#add_country_leader_role = {
+			#	character = SAL_Antosha
+			#	promote_leader = yes
+			#	country_leader = {
+			#		ideology = socialism
+			#		expire = "1965.1.1.1"
+			#		traits = { trait_sal_Antosha }
+			#	}
+			#}
 		}
 		
 		ai_will_do = {
