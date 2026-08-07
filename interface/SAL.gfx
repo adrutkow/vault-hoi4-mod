@@ -17,12 +17,12 @@ spriteTypes = {
 
     # Antosha
     spriteType = {
-        name = GFX_SAL_Antosha
+        name = GFX_SAL_antosha
         texturefile = gfx/leaders/SAL/portrait_SAL_antosha.dds
     }
     spriteType = {
-        name = GFX_idea_SAL_Antosha
-        texturefile = gfx/interface/SAL/idea_SAL_Antosha.dds
+        name = GFX_idea_SAL_antosha
+        texturefile = gfx/interface/SAL/idea_SAL_antosha.dds
     }
 
 }

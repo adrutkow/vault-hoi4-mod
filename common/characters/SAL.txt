@@ -35,12 +35,12 @@ characters = {
 		}
 	}
 
-	SAL_Antosha = {
-		name = SAL_Antosha
+	SAL_antosha = {
+		name = SAL_antosha
 		portraits = {
 			civilian = {
 				large = GFX_SAL_antosha
-				small = GFX_idea_SAL_Antosha
+				small = GFX_idea_SAL_antosha
 			}
 		}
 		country_leader = {
@@ -54,7 +54,7 @@ characters = {
 		# advisor = {
 		# 	cost = 100
 		# 	slot = theorist
-		# 	idea_token = SAL_Antosha
+		# 	idea_token = SAL_antosha
 		# 	ledger = army
 		# 	allowed = {
 		# 		original_tag = SAL

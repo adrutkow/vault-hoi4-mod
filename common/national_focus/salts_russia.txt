@@ -146,9 +146,9 @@ focus = {
 				popularity = 0.40       # Adds 40% party popularity to match the new ruling party
 			}
 
-			promote_character = SAL_Antosha
+			promote_character = SAL_antosha
 			#add_country_leader_role = {
-			#	character = SAL_Antosha
+			#	character = SAL_antosha
 			#	promote_leader = yes
 			#	country_leader = {
 			#		ideology = socialism

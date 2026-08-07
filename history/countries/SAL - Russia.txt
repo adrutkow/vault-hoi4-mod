@@ -6,7 +6,7 @@ set_technology = {
 }
 
 recruit_character = SAL_joyrge_joyd
-recruit_character = SAL_Antosha
+recruit_character = SAL_antosha
 #recruit_character = SOV_ar
 #recruit_character = SOV_acr
 #recruit_character = SOV_mt
