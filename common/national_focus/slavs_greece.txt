@@ -15,7 +15,7 @@
 	continuous_focus_position = { x = 100 y = 3000 }
 
 
-focus = {
+	focus = {
 		id = increase_ouzo_production
 		icon = GFX_focus_AFG_afghan_bank
 		
@@ -50,7 +50,7 @@ focus = {
 		ai_will_do = {
 			factor = 1
 			modifier = {
-				#TODO: add laterSLM = { has_government = communism }
+				#TODO: add laterGER = { has_government = communism }
 				factor = 1
 			}
 		}
@@ -140,13 +140,13 @@ focus = {
 		#ai_will_do = {
 		#	factor = 1
 		#	modifier = {
-		#		SLM = { has_government = communism }
+		#		GER = { has_government = communism }
 		#		factor = 1
 		#	}
 		#}
 		
 	}
-		focus = {
+	focus = {
 		id = build_an_economy
 		icon = GFX_focus_generic_industry_1
 		
@@ -155,7 +155,7 @@ focus = {
 		relative_position_id = time_to_rebuild
 		
 		available = {
-			NOT = { is_in_faction_with = GRM }
+			#NOT = { is_in_faction_with = GRM }
 		}
 			bypass = {
 		}
@@ -1611,14 +1611,14 @@ focus = {
 
 		completion_reward = {
 		
-		44 = {
-				limit = {
-					free_building_slots = {
-						building = industrial_complex
-						size > 1
-						include_locked = yes
-					}
-				}
+			44 = {
+				#limit = {
+				#	free_building_slots = {
+				#		building = industrial_complex
+				#		size > 1
+				#		include_locked = yes
+				#	}
+				#}
 				add_extra_state_shared_building_slots = 10
 				add_building_construction = {
 					type = industrial_complex
@@ -1632,13 +1632,13 @@ focus = {
 				}
 			}
 		805 = {
-				limit = {
-					free_building_slots = {
-						building = industrial_complex
-						size > 1
-						include_locked = yes
-					}
-				}
+				#limit = {
+				#	free_building_slots = {
+				#		building = industrial_complex
+				#		size > 1
+				#		include_locked = yes
+				#	}
+				#}
 				add_extra_state_shared_building_slots = 10
 				add_building_construction = {
 					type = arms_factory
@@ -1828,13 +1828,13 @@ focus = {
 		completion_reward = {
 		
 		106 = {
-				limit = {
-					free_building_slots = {
-						building = industrial_complex
-						size > 1
-						include_locked = yes
-					}
-				}
+				#limit = {
+				#	free_building_slots = {
+				#		building = industrial_complex
+				#		size > 1
+				#		include_locked = yes
+				#	}
+				#}
 				add_extra_state_shared_building_slots = 20
 				add_building_construction = {
 					type = industrial_complex
@@ -2074,13 +2074,13 @@ focus = {
 	
 			
 			212 = {
-				limit = {
-					free_building_slots = {
-						building = industrial_complex
-						size > 1
-						include_locked = yes
-					}
-				}
+				#limit = {
+				#	free_building_slots = {
+				#		building = industrial_complex
+				#		size > 1
+				#		include_locked = yes
+				#	}
+				#}
 				add_extra_state_shared_building_slots = 5
 				add_building_construction = {
 					type = industrial_complex
@@ -2093,13 +2093,34 @@ focus = {
 					instant_build = yes
 				}
 			}
-			45 = {limit = {
-					free_building_slots = {
-						building = industrial_complex
-						size > 1
-						include_locked = yes
-					}
+			45 = {
+				#limit = {
+				#	free_building_slots = {
+				#		building = industrial_complex
+				#		size > 1
+				#		include_locked = yes
+				#	}
+				#}
+				add_extra_state_shared_building_slots = 5
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
 				}
+				add_building_construction = {
+					type = infrastructure
+					level = 5
+					instant_build = yes
+				}
+			}
+			801 = {
+				#limit = {
+				#	free_building_slots = {
+				#		building = industrial_complex
+				#		size > 1
+				#		include_locked = yes
+				#	}
+				#}
 				add_extra_state_shared_building_slots = 5
 				add_building_construction = {
 					type = industrial_complex
@@ -2111,31 +2132,14 @@ focus = {
 					level = 5
 					instant_build = yes
 				}}
-			801 = {limit = {
-					free_building_slots = {
-						building = industrial_complex
-						size > 1
-						include_locked = yes
-					}
-				}
-				add_extra_state_shared_building_slots = 5
-				add_building_construction = {
-					type = industrial_complex
-					level = 1
-					instant_build = yes
-				}
-				add_building_construction = {
-					type = infrastructure
-					level = 5
-					instant_build = yes
-				}}
-			211 = {limit = {
-					free_building_slots = {
-						building = industrial_complex
-						size > 1
-						include_locked = yes
-					}
-				}
+			211 = {
+				#limit = {
+				#	free_building_slots = {
+				#		building = industrial_complex
+				#		size > 1
+				#		include_locked = yes
+				#	}
+				#}
 				add_extra_state_shared_building_slots = 5
 				add_building_construction = {
 					type = industrial_complex
@@ -2429,13 +2433,13 @@ focus = {
 		completion_reward = {
 		
 			341 = {
-				limit = {
-					free_building_slots = {
-						building = industrial_complex
-						size > 1
-						include_locked = yes
-					}
-				}
+				#limit = {
+				#	free_building_slots = {
+				#		building = industrial_complex
+				#		size > 1
+				#		include_locked = yes
+				#	}
+				#}
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = industrial_complex
@@ -2449,13 +2453,13 @@ focus = {
 				}
 			}
 			797 = {
-				limit = {
-					free_building_slots = {
-						building = industrial_complex
-						size > 1
-						include_locked = yes
-					}
-				}
+				#limit = {
+				#	free_building_slots = {
+				#		building = industrial_complex
+				#		size > 1
+				#		include_locked = yes
+				#	}
+				#}
 				add_extra_state_shared_building_slots = 50
 				add_building_construction = {
 					type = industrial_complex
@@ -2469,13 +2473,13 @@ focus = {
 				}
 			}
 			347 = {
-				limit = {
-					free_building_slots = {
-						building = industrial_complex
-						size > 1
-						include_locked = yes
-					}
-				}
+				#limit = {
+				#	free_building_slots = {
+				#		building = industrial_complex
+				#		size > 1
+				#		include_locked = yes
+				#	}
+				#}
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = industrial_complex
@@ -2489,13 +2493,13 @@ focus = {
 				}
 			}
 			340 = {
-				limit = {
-					free_building_slots = {
-						building = industrial_complex
-						size > 1
-						include_locked = yes
-					}
-				}
+				#limit = {
+				#	free_building_slots = {
+				#		building = industrial_complex
+				#		size > 1
+				#		include_locked = yes
+				#	}
+				#}
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = industrial_complex
@@ -2509,13 +2513,13 @@ focus = {
 				}
 			}
 			339 = {
-				limit = {
-					free_building_slots = {
-						building = industrial_complex
-						size > 1
-						include_locked = yes
-					}
-				}
+				#limit = {
+				#	free_building_slots = {
+				#		building = industrial_complex
+				#		size > 1
+				#		include_locked = yes
+				#	}
+				#}
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = industrial_complex
@@ -2529,13 +2533,13 @@ focus = {
 				}
 			}
 			342 = {
-				limit = {
-					free_building_slots = {
-						building = industrial_complex
-						size > 1
-						include_locked = yes
-					}
-				}
+				#limit = {
+				#	free_building_slots = {
+				#		building = industrial_complex
+				#		size > 1
+				#		include_locked = yes
+				#	}
+				#}
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = industrial_complex
@@ -2549,13 +2553,13 @@ focus = {
 				}
 			}
 			343 = {
-				limit = {
-					free_building_slots = {
-						building = industrial_complex
-						size > 1
-						include_locked = yes
-					}
-				}
+				#limit = {
+				#	free_building_slots = {
+				#		building = industrial_complex
+				#		size > 1
+				#		include_locked = yes
+				#	}
+				#}
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = industrial_complex
@@ -2569,13 +2573,13 @@ focus = {
 				}
 			}
 			49 = {
-				limit = {
-					free_building_slots = {
-						building = industrial_complex
-						size > 1
-						include_locked = yes
-					}
-				}
+				#limit = {
+				#	free_building_slots = {
+				#		building = industrial_complex
+				#		size > 1
+				#		include_locked = yes
+				#	}
+				#}
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = industrial_complex
@@ -2589,13 +2593,13 @@ focus = {
 				}
 			}
 			346 = {
-				limit = {
-					free_building_slots = {
-						building = industrial_complex
-						size > 1
-						include_locked = yes
-					}
-				}
+				#limit = {
+				#	free_building_slots = {
+				#		building = industrial_complex
+				#		size > 1
+				#		include_locked = yes
+				#	}
+				#}
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = industrial_complex
@@ -2609,13 +2613,13 @@ focus = {
 				}
 			}
 			345 = {
-				limit = {
-					free_building_slots = {
-						building = industrial_complex
-						size > 1
-						include_locked = yes
-					}
-				}
+				#limit = {
+				#	free_building_slots = {
+				#		building = industrial_complex
+				#		size > 1
+				#		include_locked = yes
+				#	}
+				#}
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = industrial_complex
@@ -2629,13 +2633,13 @@ focus = {
 				}
 			}
 			344 = {
-				limit = {
-					free_building_slots = {
-						building = industrial_complex
-						size > 1
-						include_locked = yes
-					}
-				}
+				#limit = {
+				#	free_building_slots = {
+				#		building = industrial_complex
+				#		size > 1
+				#		include_locked = yes
+				#	}
+				#}
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = industrial_complex
@@ -2649,13 +2653,13 @@ focus = {
 				}
 			}
 			348 = {
-				limit = {
-					free_building_slots = {
-						building = industrial_complex
-						size > 1
-						include_locked = yes
-					}
-				}
+				#limit = {
+				#	free_building_slots = {
+				#		building = industrial_complex
+				#		size > 1
+				#		include_locked = yes
+				#	}
+				#}
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = industrial_complex
@@ -2669,13 +2673,13 @@ focus = {
 				}
 			}
 			798 = {
-				limit = {
-					free_building_slots = {
-						building = industrial_complex
-						size > 1
-						include_locked = yes
-					}
-				}
+				#limit = {
+				#	free_building_slots = {
+				#		building = industrial_complex
+				#		size > 1
+				#		include_locked = yes
+				#	}
+				#}
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = industrial_complex
@@ -2689,13 +2693,13 @@ focus = {
 				}
 			}
 			356 = {
-				limit = {
-					free_building_slots = {
-						building = industrial_complex
-						size > 1
-						include_locked = yes
-					}
-				}
+				#limit = {
+				#	free_building_slots = {
+				#		building = industrial_complex
+				#		size > 1
+				#		include_locked = yes
+				#	}
+				#}
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = industrial_complex
@@ -2709,13 +2713,13 @@ focus = {
 				}
 			}
 			355 = {
-				limit = {
-					free_building_slots = {
-						building = industrial_complex
-						size > 1
-						include_locked = yes
-					}
-				}
+				#limit = {
+				#	free_building_slots = {
+				#		building = industrial_complex
+				#		size > 1
+				#		include_locked = yes
+				#	}
+				#}
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = industrial_complex
@@ -2729,13 +2733,13 @@ focus = {
 				}
 			}
 			349 = {
-				limit = {
-					free_building_slots = {
-						building = industrial_complex
-						size > 1
-						include_locked = yes
-					}
-				}
+				#limit = {
+				#	free_building_slots = {
+				#		building = industrial_complex
+				#		size > 1
+				#		include_locked = yes
+				#	}
+				#}
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = industrial_complex
@@ -2749,13 +2753,13 @@ focus = {
 				}
 			}
 			354 = {
-				limit = {
-					free_building_slots = {
-						building = industrial_complex
-						size > 1
-						include_locked = yes
-					}
-				}
+				#limit = {
+				#	free_building_slots = {
+				#		building = industrial_complex
+				#		size > 1
+				#		include_locked = yes
+				#	}
+				#}
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = industrial_complex
@@ -2769,13 +2773,13 @@ focus = {
 				}
 			}
 			353 = {
-				limit = {
-					free_building_slots = {
-						building = industrial_complex
-						size > 1
-						include_locked = yes
-					}
-				}
+				#limit = {
+				#	free_building_slots = {
+				#		building = industrial_complex
+				#		size > 1
+				#		include_locked = yes
+				#	}
+				#}
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = industrial_complex
@@ -2789,13 +2793,13 @@ focus = {
 				}
 			}
 			350 = {
-				limit = {
-					free_building_slots = {
-						building = industrial_complex
-						size > 1
-						include_locked = yes
-					}
-				}
+				#limit = {
+				#	free_building_slots = {
+				#		building = industrial_complex
+				#		size > 1
+				#		include_locked = yes
+				#	}
+				#}
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = industrial_complex
@@ -2809,13 +2813,13 @@ focus = {
 				}
 			}
 			352 = {
-				limit = {
-					free_building_slots = {
-						building = industrial_complex
-						size > 1
-						include_locked = yes
-					}
-				}
+				#limit = {
+				#	free_building_slots = {
+				#		building = industrial_complex
+				#		size > 1
+				#		include_locked = yes
+				#	}
+				#}
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = industrial_complex
@@ -2829,13 +2833,13 @@ focus = {
 				}
 			}
 			800 = {
-				limit = {
-					free_building_slots = {
-						building = industrial_complex
-						size > 1
-						include_locked = yes
-					}
-				}
+				#limit = {
+				#	free_building_slots = {
+				#		building = industrial_complex
+				#		size > 1
+				#		include_locked = yes
+				#	}
+				#}
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = industrial_complex
@@ -3013,52 +3017,50 @@ focus = {
 		
 	}
 	
-		focus = {
-		id = ask_for_rodos
-		icon = GFX_focus_ITA_italian_irredentism
-		
-		x = 0
-		y = 1
-		relative_position_id = ask_for_cyprus
-		
-		available = {
-			NOT = { is_in_faction_with = BUL }
-		
-		}
-			bypass = {
-
-		}
-		
-		cost = 5
-		prerequisite = { focus = ask_for_cyprus }
-		
-	
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
-		completion_reward = {
-			every_state = { 
-    limit = { is_owned_by = ALI  is_core_of = SLA }
-    SLA = { transfer_state = PREV }
-}
-		}
-		
-		ai_will_do = {
-			factor = 1
-			modifier = {
-				BUL = { has_government = communism }
-				factor = 1
+	focus = {
+			id = ask_for_rodos
+			icon = GFX_focus_ITA_italian_irredentism
+			
+			x = 0
+			y = 1
+			relative_position_id = ask_for_cyprus
+			
+			available = {
+				NOT = { is_in_faction_with = BUL }
+			
 			}
-		}
+				bypass = {
+
+			}
+			
+			cost = 5
+			prerequisite = { focus = ask_for_cyprus }
+			
 		
+
+			cancel_if_invalid = yes
+			continue_if_invalid = no
+			available_if_capitulated = no
+
+			completion_reward = {
+				#TODO: not sure what to do with this
+				#every_state = { 
+				#limit = { is_owned_by = ALI  is_core_of = SLA }
+				#SLA = { transfer_state = PREV }
+			}
+			ai_will_do = {
+				factor = 1
+				modifier = {
+					BUL = { has_government = communism }
+					factor = 1
+				}
+			}
 	}
 	
 	
-		focus = {
+	focus = {
 		id = rebuild_the_colossus
-		icon = GFX_goal_colossus
+		icon = GFX_focus_generic_africa_infrastructure #GFX_goal_colossus #TODO: used to be GFX_goal_colossus
 		
 		x = 0
 		y = 1
@@ -3082,7 +3084,7 @@ focus = {
 		available_if_capitulated = no
 
 		completion_reward = {
-			add_ideas {new_colossus_of_rhodes}
+			add_ideas = {new_colossus_of_rhodes}
 		}
 		
 		ai_will_do = {
@@ -3095,7 +3097,7 @@ focus = {
 		
 	}
 	
-		focus = {
+	focus = {
 		id = balkan_supremacy
 		icon = GFX_focus_GRE_resurrecting_the_megali_idea
 		
@@ -3350,7 +3352,7 @@ focus = {
 		relative_position_id = greece_reclaim_its_glory
 		
 		available = {
-			NOT = { is_in_faction_with = GLE }
+			NOT = { is_in_faction_with = POP }
 		
 		}
 			bypass = {
@@ -3368,7 +3370,7 @@ focus = {
 
 		completion_reward = {
 			create_wargoal = {
-				target = GLE
+				target = POP
 				type = puppet_wargoal_focus
 				expire = 0 
 			}
@@ -3377,7 +3379,7 @@ focus = {
 		ai_will_do = {
 			factor = 1
 			modifier = {
-				GLE = { has_government = communism }
+				POP = { has_government = communism }
 				factor = 1
 			}
 		}
@@ -3394,7 +3396,7 @@ focus = {
 		relative_position_id = greece_reclaim_its_glory
 		
 		available = {
-			NOT = { is_in_faction_with = GLE }
+			NOT = { is_in_faction_with = POP }
 		
 		}
 			bypass = {
@@ -3412,13 +3414,13 @@ focus = {
 
 		completion_reward = {
 			create_faction = "Vault Pact"
-			Add_to_faction = GLE
+			Add_to_faction = POP
 		}
 		
 		ai_will_do = {
 			factor = 1
 			modifier = {
-				GLE = { has_government = communism }
+				POP = { has_government = communism }
 				factor = 1
 			}
 		}
@@ -3458,7 +3460,7 @@ focus = {
 		ai_will_do = {
 			factor = 1
 			modifier = {
-				GLE = { has_government = communism }
+				POP = { has_government = communism }
 				factor = 1
 			}
 		}
@@ -3498,7 +3500,7 @@ focus = {
 		ai_will_do = {
 			factor = 1
 			modifier = {
-				GLE = { has_government = communism }
+				POP = { has_government = communism }
 				factor = 1
 			}
 		}
@@ -3542,7 +3544,7 @@ focus = {
 		ai_will_do = {
 			factor = 1
 			modifier = {
-				GLE = { has_government = communism }
+				POP = { has_government = communism }
 				factor = 1
 			}
 		}
@@ -3559,7 +3561,7 @@ focus = {
 		relative_position_id = attack_the_gremlin_of_moscow
 		
 		available = {
-			NOT = { is_in_faction_with = GLE }
+			NOT = { is_in_faction_with = POP }
 		
 		}
 			bypass = {
@@ -3577,7 +3579,8 @@ focus = {
 
 		completion_reward = {
 			create_wargoal = {
-				target = LIL
+				#TODO: used to be LIL, removed for error
+				target = GER
 				type = puppet_wargoal_focus
 				expire = 0 
 			}
@@ -3586,7 +3589,7 @@ focus = {
 		ai_will_do = {
 			factor = 1
 			modifier = {
-				GLE = { has_government = communism }
+				POP = { has_government = communism }
 				factor = 1
 			}
 		}
@@ -3652,7 +3655,7 @@ focus = {
 		ai_will_do = {
 			factor = 1
 			modifier = {
-				GLE = { has_government = communism }
+				POP = { has_government = communism }
 				factor = 1
 			}
 		}
@@ -3723,18 +3726,18 @@ focus = {
 	
 		
 		
-		ai_will_do = {
-			factor = 1
-			modifier = {
-				SLM = { has_government = communism }
-				factor = 1
-			}
-		}
+		#ai_will_do = {
+		#	factor = 1
+		#	modifier = {
+		#		GER = { has_government = communism }
+		#		factor = 1
+		#	}
+		#}
 	}
 	
 }		
 
-}
+}s
 
 
 

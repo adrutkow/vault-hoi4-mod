@@ -388,13 +388,13 @@
 		
 		}
 		
-		ai_will_do = {
-			factor = 2
-			modifier = {
-				SLM = { has_government = communism }
-				factor = 0
-			}
-		}
+		#ai_will_do = {
+		#	factor = 2
+		#	modifier = {
+		#		GER = { has_government = communism }
+		#		factor = 0
+		#	}
+		#}
 	}
 		
 		focus = {
@@ -511,12 +511,7 @@
 		available_if_capitulated = no
 
 		completion_reward = {
-		
-		  
-		  add_country_leader_trait = keeper_of_eternal_peace
-		  
-		
-		
+			add_country_leader_trait = keeper_of_eternal_peace
 		}
 		
 		ai_will_do = {
