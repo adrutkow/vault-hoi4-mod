@@ -137,13 +137,13 @@ focus = {
 		
 		}
 		
-		ai_will_do = {
-			factor = 1
-			modifier = {
-				SLM = { has_government = communism }
-				factor = 1
-			}
-		}
+		#ai_will_do = {
+		#	factor = 1
+		#	modifier = {
+		#		SLM = { has_government = communism }
+		#		factor = 1
+		#	}
+		#}
 		
 	}
 		focus = {
@@ -156,10 +156,8 @@ focus = {
 		
 		available = {
 			NOT = { is_in_faction_with = GRM }
-		
 		}
 			bypass = {
-
 		}
 		
 		cost = 5
