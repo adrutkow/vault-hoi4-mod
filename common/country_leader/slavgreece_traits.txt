@@ -1,0 +1,56 @@
+leader_traits = {
+	#TODO: Make it what it was, this is placeholder
+    mafioso_trait = {
+        random = no
+		sprite = 13
+
+		fascism_drift = 0.1
+        army_attack_factor = 0.1
+		defence = 0.1
+		war_support_weekly = 0.01
+    }
+	
+	#TODO: Make it what it was, this is placeholder
+	metaxismic_economics_trait = {
+		random = no
+		sprite = 13
+
+		fascism_drift = 0.1
+        army_attack_factor = 0.1
+		defence = 0.1
+		war_support_weekly = 0.01
+	}
+
+	#TODO: Make it what it was, this is placeholder
+	creator_of_dragonball_trait = {
+		random = no
+		sprite = 13
+
+		fascism_drift = 0.1
+        army_attack_factor = 0.1
+		defence = 0.1
+		war_support_weekly = 0.01
+	}
+
+	#TODO: Make it what it was, this is placeholder
+	schizo_trait = {
+		random = no
+		sprite = 13
+
+		fascism_drift = 0.1
+        army_attack_factor = 0.1
+		defence = 0.1
+		war_support_weekly = 0.01
+	}
+
+	#TODO: Make it what it was, this is placeholder
+	father_of_the_greeks = {
+		random = no
+		sprite = 13
+
+		fascism_drift = 0.1
+        army_attack_factor = 0.1
+		defence = 0.1
+		war_support_weekly = 0.01
+	}
+}

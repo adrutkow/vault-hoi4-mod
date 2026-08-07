@@ -58,11 +58,11 @@ characters={
 		
 	advisor={
 	
-	portraits={
-			civilian={
-				small="GFX_portrait_sla_alexander_the_great_small"
-			}
-		}
+	# portraits={
+	# 		civilian={
+	# 			small="GFX_portrait_sla_alexander_the_great_small"
+	# 		}
+	# 	}
 	
 				slot = army_chief
 				idea_token = SLA_alexander_the_great
@@ -140,7 +140,7 @@ characters={
 		country_leader={
 			name = "Anas 'Slav' Papadopoulos"
 	        desc = "The Greek guy himself"
-        	picture = "Anas.dds"
+        	#picture = "Anas.dds"
 	       ideology = fascism_ideology
 		   
 	      traits = {
@@ -273,7 +273,6 @@ characters={
 					large=GFX_portrait_GRE_ioannis_metaxas
 				}
 			}
-			cost = 200
 			advisor={
 				slot = political_advisor
 				idea_token = SLA_ioannis_metaxas
@@ -281,7 +280,7 @@ characters={
 					original_tag = SLA
 					
 				}
-				
+				cost = 200
 				traits = {
 					schizo_trait
 				}
@@ -361,8 +360,8 @@ characters={
 					large=GFX_portrait_GRE_ioannis_metaxas
 				}
 			}
-			cost = 200
 			advisor={
+				cost = 200
 				slot = political_advisor
 				idea_token = SLA_ata
 				allowed = {
@@ -386,8 +385,8 @@ characters={
 					large=GFX_portrait_GRE_ioannis_metaxas
 				}
 			}
-			cost = 200
 			advisor={
+				cost = 200
 				slot = political_advisor
 				idea_token = SLA_atag
 				allowed = {
