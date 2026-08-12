@@ -12,31 +12,21 @@ focus_tree = {
 	}
 
 	focus = {
-		id = kill_dubstep_land
-		icon = GFX_focus_AFG_anti_malaria
+		id = DUB_qol_improvements
+		icon = GFX_focus_placeholder
 		
 		x = 0
 		y = 0
-		#relative_position_id = kill_dubstep_land
 		
 		available = {
-			#TODO: add later
-			#NOT = { is_in_faction_with = DUB }
-		
 		}
-			bypass = {
 
+			bypass = {
 		}
 		
 		cost = 10
 		#prerequisite = { focus = loss_and_defeat }
 		
-	
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-
 		completion_reward = {
 		create_wargoal = {
 				target = DUB #TODO: add laterDUB
@@ -56,6 +46,44 @@ focus_tree = {
 		}
 		
 
+	}
+
+	focus = {
+		id = DUB_tastier_snow
+		icon = GFX_focus_DUB_tastier_snow
+		relative_position_id = DUB_qol_improvements
+		x = 0
+		y = 1
+		cost = 5
+		prerequisite = {
+			focus = DUB_qol_improvements
+		}
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = DUB_meowl_pops
+		icon = GFX_focus_DUB_meowl_pops
+		relative_position_id = DUB_tastier_snow
+		x = 0
+		y = 1
+		cost = 5
+		prerequisite = {
+			focus = DUB_tastier_snow
+		}
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+		}
 	}
 
 	
