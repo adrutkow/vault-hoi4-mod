@@ -11,9 +11,121 @@ focus_tree = {
 		}
 	}
 
+	############################
+	####  POLITICAL SECTION ####
+	############################
+
+
+	focus = {
+		id = DUB_political_efforts
+		icon = GFX_goal_generic_political_pressure
+		#relative_position_id = DUB_qol_improvements
+		x = 12
+		y = 0
+		cost = 5
+		prerequisite = {
+		}
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+		}
+	}
+
+
+	focus = {
+		id = DUB_recruit_sidorovich
+		icon = GFX_focus_DUB_sidorovich
+		relative_position_id = DUB_political_efforts
+		x = 0
+		y = 1
+		cost = 5
+		prerequisite = {
+			focus = DUB_political_efforts
+		}
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+		}
+	}
+
+
+	############################
+	####  INDUSTRY SECTION  ####
+	############################
+
+	focus = {
+		id = DUB_industry_efforts
+		icon = GFX_focus_generic_modernize_industry
+		#relative_position_id = DUB_qol_improvements
+		x = 9
+		y = 0
+		cost = 5
+		prerequisite = {
+		}
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = DUB_hamster_wheels
+		icon = GFX_focus_DUB_hamster_wheels
+		relative_position_id = DUB_industry_efforts
+		x = 0
+		y = 1
+		cost = 5
+		prerequisite = {
+			focus = DUB_industry_efforts
+		}
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+		}
+	}
+
+	
+	############################
+	####  	WAR SECTION 	####
+	############################
+
+	focus = {
+		id = DUB_prepare_for_war
+		icon = GFX_focus_RAJ_lions_of_the_great_war
+		#relative_position_id = DUB_qol_improvements
+		x = 5
+		y = 0
+		cost = 5
+		prerequisite = {
+		}
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+		}
+	}
+
+	############################
+	####  UTILITIES SECTION ####
+	############################
+
 	focus = {
 		id = DUB_qol_improvements
-		icon = GFX_focus_placeholder
+		icon = GFX_focus_DUB_qol_improvements
 		
 		x = 0
 		y = 0
@@ -49,6 +161,44 @@ focus_tree = {
 	}
 
 	focus = {
+		id = DUB_branling
+		icon = GFX_focus_DUB_branling
+		relative_position_id = DUB_qol_improvements
+		x = -2
+		y = 1
+		cost = 5
+		prerequisite = {
+			focus = DUB_qol_improvements
+		}
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = DUB_toilets
+		icon = GFX_focus_DUB_toilets
+		relative_position_id = DUB_qol_improvements
+		x = 2
+		y = 1
+		cost = 5
+		prerequisite = {
+			focus = DUB_qol_improvements
+		}
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+		}
+	}
+
+	focus = {
 		id = DUB_tastier_snow
 		icon = GFX_focus_DUB_tastier_snow
 		relative_position_id = DUB_qol_improvements
@@ -76,6 +226,32 @@ focus_tree = {
 		cost = 5
 		prerequisite = {
 			focus = DUB_tastier_snow
+		}
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = DUB_pregnant
+		icon = GFX_focus_DUB_pregnant
+		relative_position_id = DUB_qol_improvements
+		x = 0
+		y = 3
+		cost = 5
+		prerequisite = {
+			focus = DUB_meowl_pops
+		}
+		prerequisite = {
+			focus = DUB_branling
+		}
+
+		prerequisite = {
+			focus = DUB_toilets
 		}
 
 		ai_will_do = {

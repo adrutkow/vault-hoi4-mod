@@ -6,6 +6,15 @@ set_technology = {
 }
 
 recruit_character = DUB_albanian_terumi
+recruit_character = DUB_evil_gooning_springy
+recruit_character = DUB_fenomeno
+recruit_character = DUB_freaky_rite
+recruit_character = DUB_lion
+recruit_character = DUB_meal
+recruit_character = DUB_peprika
+recruit_character = DUB_peter_griffin
+recruit_character = DUB_play_me
+recruit_character = DUB_sidorovich
 
 set_convoys = 20
 

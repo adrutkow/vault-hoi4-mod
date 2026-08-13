@@ -202,19 +202,32 @@ spriteTypes = {
 
 	# meowl_kits 2
 	spriteType = {
-		name = GFX_focus_DUB_meowl_kits
+		name = GFX_focus_DUB_meowl_kits_2
 		texturefile = "gfx/interface/DUB/focus_DUB_meowl_kits_2.dds"
 	}
 
 	# meowl_kits 3
 	spriteType = {
-		name = GFX_focus_DUB_meowl_kits
+		name = GFX_focus_DUB_meowl_kits_3
 		texturefile = "gfx/interface/DUB/focus_DUB_meowl_kits_3.dds"
 	}
 
+	# qol_improvements
 	spriteType = {
 		name = GFX_focus_DUB_qol_improvements
 		texturefile = "gfx/interface/focus_placeholder.dds"
+	}
+
+	# attack antonland
+	spriteType = {
+		name = GFX_focus_DUB_attack_antonland
+		texturefile = "gfx/interface/DUB/focus_DUB_attack_antonland.dds"
+	}
+
+	# obelisk
+	spriteType = {
+		name = GFX_focus_DUB_obelisk
+		texturefile = "gfx/interface/DUB/focus_DUB_obelisk.dds"
 	}
 	
 }
