@@ -563,6 +563,38 @@ focus_tree = {
 		}
 	}
 
+
+	focus = {
+		id = SPE_ally_poland
+		icon = GFX_focus_generic_ally_antonland
+		relative_position_id = SPE_ally_lean_kingdom
+		x = 4
+		y = 0
+		cost = 5
+
+		ai_will_do = {
+			factor = 10
+		}
+		completion_reward = {
+			annex_country = {
+				target = POL
+				transfer_troops = yes
+			}
+			set_cosmetic_tag = SPEPOL
+
+			if = {
+				limit = {
+					10 = {
+						is_owned_by = SPE
+					}
+				}
+				set_capital = {
+					state = 10
+				}
+			}
+		}
+	}
+
 	############################
 	#### BAKUGANBOT SECTION ####
 	############################

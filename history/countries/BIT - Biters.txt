@@ -82,3 +82,9 @@ set_popularities = {
 	}
 }
 
+
+1937.1.1 = {
+	country_event = {
+		id = biters.1
+	}
+}

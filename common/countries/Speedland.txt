@@ -3,4 +3,4 @@
 graphical_culture = speedculture_gfx
 graphical_culture_2d = western_european_2d
 
-color = { 255  255  0 }
+color = rgb { 255  255  51 }

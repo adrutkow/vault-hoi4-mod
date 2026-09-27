@@ -10,6 +10,11 @@ set_variable = {
     value = 67
 }
 
+create_wargoal = {
+    type = annex_everything
+    target = BIT
+}
+
 recruit_character = SPE_adam_the_first
 recruit_character = SPE_krzyk_brzeszczykiewicz
 recruit_character = SPE_leon_whitefungus

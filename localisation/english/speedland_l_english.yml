@@ -29,6 +29,15 @@
  SPE_ADJ:0 "Speedlandian"
  SPE_subject:0 "$OVERLORDADJ$ $SPE$"
  SPE_subject_DEF:0 "$OVERLORDADJ$ $SPE$"
+ SPEPOL:0 "Polish Speedland"
+ SPEPOL_fascism:0 "Polish Speedland"
+ SPEPOL_democratic:0 "Polish Speedland"
+ SPEPOL_democratic_DEF:0 "Polish Speedland"
+ SPEPOL_neutrality:0 "Polish Speedland"
+ SPEPOL_neutrality_DEF:0 "Polish Speedland"
+ SPEPOL_communism:0 "The people's Polish Speedland"
+ SPEPOL_communism_DEF:0 "The people's Polish Speedland"
+ 
 
  # TRAITS
  trait_spe_krzyk:0 "Love for Speedland"
