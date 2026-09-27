@@ -95,3 +95,17 @@
  SPE_FAITH_DISPLAY:0 "[?ROOT.SPE_faith|0]"
  SPE_ct_focus_study_polish_mosques:0 "§GUnlocks§! the §YPolish Mosque§! building."
  SPE_ct_gain_50_faith:0 "Gain §Y50§! £GFX_icon_faith Faith."
+
+# MISC
+ BIT_hates_SPE:0 "Polluting faggots"
+ SPE_hates_BIT:0 "Bug faggots"
+ SPE_likes_SAL:0 "Contributes to HOI4 mod"
+ SPE_hates_SPO:0 "Doesn't play rust with me"
+ SPE_likes_GLO:0 "Helped in farming sim 22 contract"
+ SPE_hates_FRA:0 "French"
+ SPE_hates_BEL:0 "Stinky Brussels"
+ SPE_likes_BEL:0 "Kebab"
+ SPE_likes_SLA:0 "Greek"
+ SPE_likes_DUB:0 "Homik"
+
+

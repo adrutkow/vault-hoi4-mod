@@ -16,6 +16,11 @@ recruit_character = BIT_gay_spitter
 
 set_convoys = 20
 
+add_opinion_modifier = {
+	target = SPE
+	modifier = BIT_hates_SPE
+}
+
 1939.1.1 = {
 	
 	#generic focuses

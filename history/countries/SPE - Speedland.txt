@@ -25,6 +25,52 @@ recruit_character = SPE_remag_torio
 
 set_convoys = 20
 
+
+add_opinion_modifier = {
+	target = BIT
+	modifier = SPE_hates_BIT
+}
+
+add_opinion_modifier = {
+	target = SAL
+	modifier = SPE_likes_SAL
+}
+
+add_opinion_modifier = {
+	target = SLA
+	modifier = SPE_likes_SLA
+}
+
+add_opinion_modifier = {
+	target = DUB
+	modifier = SPE_likes_DUB
+}
+
+add_opinion_modifier = {
+	target = GLO
+	modifier = SPE_likes_GLO
+}
+
+add_opinion_modifier = {
+	target = SPO
+	modifier = SPE_hates_SPO
+}
+
+add_opinion_modifier = {
+	target = FRA
+	modifier = SPE_hates_FRA
+}
+
+add_opinion_modifier = {
+	target = BEL
+	modifier = SPE_hates_BEL
+}
+
+add_opinion_modifier = {
+	target = BEL
+	modifier = SPE_likes_BEL
+}
+
 1939.1.1 = {
 	
 	#generic focuses
