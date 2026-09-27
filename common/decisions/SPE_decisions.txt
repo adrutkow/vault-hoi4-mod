@@ -1,4 +1,5 @@
 SPE_faith_decisions_category = {
+    #TODO: Currently visible for everyone, is nono
     SPE_recruit_holy_militia = {
         icon = infiltrate_state
         available = {
